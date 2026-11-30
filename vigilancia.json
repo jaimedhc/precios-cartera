@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T02:10:05+01:00",
+  "actualizado": "2026-11-30T11:21:16+01:00",
   "regla": "Compra en caída: entrada solo si el último cierre está al menos un 20 % por debajo del cierre más alto del último año y es más alto que los cierres de las 3 sesiones anteriores (ha dejado de caer). Stop orientativo: el mínimo de las últimas 10 sesiones, pero nunca más de un 8 % por debajo del cierre. La media de 200 sesiones es solo una referencia de hasta dónde suele llegar un rebote. El crecimiento del negocio, la valoración y la fecha de resultados se comprueban aparte.",
   "nota": "Calculado con cierres diarios sin ajustar por dividendos (como los gráficos del bróker), solo con sesiones ya cerradas. 'en_curso' es el precio de la sesión abierta, si la hay. 'stop_orientativo' supone entrar al último cierre.",
   "valores": [
@@ -53,7 +53,11 @@
       "distancia_stop": -0.0211,
       "media_200": 4.8881,
       "distancia_media_200": 0.088,
-      "fuente": "Yahoo Finance (IAG.MC)"
+      "fuente": "Yahoo Finance (IAG.MC)",
+      "en_curso": {
+        "fecha": "2026-11-30",
+        "precio": 5.304
+      }
     },
     {
       "id": "ES0109067019",
@@ -79,7 +83,11 @@
       "distancia_stop": -0.0519,
       "media_200": 53.5168,
       "distancia_media_200": 0.1727,
-      "fuente": "Yahoo Finance (AMS.MC)"
+      "fuente": "Yahoo Finance (AMS.MC)",
+      "en_curso": {
+        "fecha": "2026-11-30",
+        "precio": 63.14
+      }
     },
     {
       "id": "ES0173516115",
@@ -105,7 +113,11 @@
       "distancia_stop": -0.018,
       "media_200": 25.0467,
       "distancia_media_200": 0.1099,
-      "fuente": "Yahoo Finance (REP.MC)"
+      "fuente": "Yahoo Finance (REP.MC)",
+      "en_curso": {
+        "fecha": "2026-11-30",
+        "precio": 28.4
+      }
     },
     {
       "id": "ES0118594417",
@@ -131,7 +143,11 @@
       "distancia_stop": -0.08,
       "media_200": 56.0183,
       "distancia_media_200": 0.0243,
-      "fuente": "Yahoo Finance (IDR.MC)"
+      "fuente": "Yahoo Finance (IDR.MC)",
+      "en_curso": {
+        "fecha": "2026-11-30",
+        "precio": 58.18
+      }
     },
     {
       "id": "JE00BN574F90",
@@ -157,7 +173,11 @@
       "distancia_stop": -0.0353,
       "media_200": 1048.48,
       "distancia_media_200": 0.0644,
-      "fuente": "Yahoo Finance (WIZZ.L)"
+      "fuente": "Yahoo Finance (WIZZ.L)",
+      "en_curso": {
+        "fecha": "2026-11-30",
+        "precio": 1095.0
+      }
     }
   ],
   "fallos": []
