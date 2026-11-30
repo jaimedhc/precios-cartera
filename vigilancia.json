@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T11:21:16+01:00",
+  "actualizado": "2026-12-01T00:34:27+01:00",
   "regla": "Compra en caída: entrada solo si el último cierre está al menos un 20 % por debajo del cierre más alto del último año y es más alto que los cierres de las 3 sesiones anteriores (ha dejado de caer). Stop orientativo: el mínimo de las últimas 10 sesiones, pero nunca más de un 8 % por debajo del cierre. La media de 200 sesiones es solo una referencia de hasta dónde suele llegar un rebote. El crecimiento del negocio, la valoración y la fecha de resultados se comprueban aparte.",
   "nota": "Calculado con cierres diarios sin ajustar por dividendos (como los gráficos del bróker), solo con sesiones ya cerradas. 'en_curso' es el precio de la sesión abierta, si la hay. 'stop_orientativo' supone entrar al último cierre.",
   "valores": [
@@ -9,24 +9,24 @@
       "simbolo": "NVDA",
       "mercado": "Nasdaq",
       "divisa": "USD",
-      "fecha": "2026-11-27",
-      "cierre": 150.49,
-      "cambio_1d": 0.008,
-      "cambio_5d": 0.0309,
-      "cambio_20d": -0.2957,
+      "fecha": "2026-11-30",
+      "cierre": 152.55,
+      "cambio_1d": 0.0137,
+      "cambio_5d": 0.2152,
+      "cambio_20d": -0.2545,
       "max_52s": 239.24,
       "fecha_max_52s": "2026-10-06",
-      "caida_desde_max_52s": 0.371,
+      "caida_desde_max_52s": 0.3624,
       "en_caida": true,
-      "max_3_previo": 165.05,
+      "max_3_previo": 155.38,
       "giro": false,
       "senal_entrada": false,
-      "rebote_desde_minimo_20": 0.1988,
+      "rebote_desde_minimo_20": 0.2152,
       "min_10": 124.5,
-      "stop_orientativo": 138.45,
+      "stop_orientativo": 140.35,
       "distancia_stop": -0.08,
-      "media_200": 202.68,
-      "distancia_media_200": -0.2575,
+      "media_200": 202.5,
+      "distancia_media_200": -0.2467,
       "fuente": "Yahoo Finance (NVDA)"
     },
     {
@@ -53,11 +53,7 @@
       "distancia_stop": -0.0211,
       "media_200": 4.8881,
       "distancia_media_200": 0.088,
-      "fuente": "Yahoo Finance (IAG.MC)",
-      "en_curso": {
-        "fecha": "2026-11-30",
-        "precio": 5.304
-      }
+      "fuente": "Yahoo Finance (IAG.MC)"
     },
     {
       "id": "ES0109067019",
@@ -83,11 +79,7 @@
       "distancia_stop": -0.0519,
       "media_200": 53.5168,
       "distancia_media_200": 0.1727,
-      "fuente": "Yahoo Finance (AMS.MC)",
-      "en_curso": {
-        "fecha": "2026-11-30",
-        "precio": 63.14
-      }
+      "fuente": "Yahoo Finance (AMS.MC)"
     },
     {
       "id": "ES0173516115",
@@ -113,11 +105,7 @@
       "distancia_stop": -0.018,
       "media_200": 25.0467,
       "distancia_media_200": 0.1099,
-      "fuente": "Yahoo Finance (REP.MC)",
-      "en_curso": {
-        "fecha": "2026-11-30",
-        "precio": 28.4
-      }
+      "fuente": "Yahoo Finance (REP.MC)"
     },
     {
       "id": "ES0118594417",
@@ -143,11 +131,7 @@
       "distancia_stop": -0.08,
       "media_200": 56.0183,
       "distancia_media_200": 0.0243,
-      "fuente": "Yahoo Finance (IDR.MC)",
-      "en_curso": {
-        "fecha": "2026-11-30",
-        "precio": 58.18
-      }
+      "fuente": "Yahoo Finance (IDR.MC)"
     },
     {
       "id": "JE00BN574F90",
@@ -155,29 +139,25 @@
       "simbolo": "WIZZ.L",
       "mercado": "Bolsa de Londres",
       "divisa": "GBp",
-      "fecha": "2026-11-27",
-      "cierre": 1116.0,
-      "cambio_1d": -0.0253,
-      "cambio_5d": 0.0314,
-      "cambio_20d": 0.144,
+      "fecha": "2026-11-30",
+      "cierre": 1107.0,
+      "cambio_1d": -0.0081,
+      "cambio_5d": -0.0221,
+      "cambio_20d": 0.0779,
       "max_52s": 1447.0,
       "fecha_max_52s": "2026-02-04",
-      "caida_desde_max_52s": 0.2287,
+      "caida_desde_max_52s": 0.235,
       "en_caida": true,
       "max_3_previo": 1151.0,
       "giro": false,
       "senal_entrada": false,
-      "rebote_desde_minimo_20": 0.1071,
+      "rebote_desde_minimo_20": 0.0982,
       "min_10": 1076.65,
       "stop_orientativo": 1076.65,
-      "distancia_stop": -0.0353,
-      "media_200": 1048.48,
-      "distancia_media_200": 0.0644,
-      "fuente": "Yahoo Finance (WIZZ.L)",
-      "en_curso": {
-        "fecha": "2026-11-30",
-        "precio": 1095.0
-      }
+      "distancia_stop": -0.0274,
+      "media_200": 1046.97,
+      "distancia_media_200": 0.0573,
+      "fuente": "Yahoo Finance (WIZZ.L)"
     }
   ],
   "fallos": []

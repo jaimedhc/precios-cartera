@@ -12,16 +12,16 @@
     "id": "LU0625737910",
     "nombre": "Pictet China Index",
     "tipo": "Fondo",
-    "precio": 117.66,
+    "precio": 121.87,
     "divisa": "EUR",
-    "fecha": "2026-11-26",
+    "fecha": "2026-11-27",
     "fuente": "FT Markets"
   },
   {
     "id": "LU0171305526",
     "nombre": "BlackRock World Gold",
     "tipo": "Fondo",
-    "precio": 84.922,
+    "precio": 84.709,
     "divisa": "EUR",
     "fecha": "2026-11-30",
     "fuente": "Yahoo Finance"
@@ -30,16 +30,16 @@
     "id": "IE000QAZP7L2",
     "nombre": "iShares Emerging Markets (S Acc EUR)",
     "tipo": "Fondo",
-    "precio": 12.4,
+    "precio": 12.7,
     "divisa": "EUR",
-    "fecha": "2026-11-26",
+    "fecha": "2026-11-27",
     "fuente": "FT Markets"
   },
   {
     "id": "IE00B43VDT70",
     "nombre": "Plata física (ETC)",
     "tipo": "ETC",
-    "precio": 38.195,
+    "precio": 37.585,
     "divisa": "EUR",
     "fecha": "2026-11-30",
     "fuente": "Yahoo Finance"
@@ -48,61 +48,61 @@
     "id": "CA2548481043",
     "nombre": "District Metals",
     "tipo": "Acción",
-    "precio": 0.36,
+    "precio": 0.305,
     "divisa": "CAD",
-    "fecha": "2026-11-27",
+    "fecha": "2026-11-30",
     "fuente": "Yahoo Finance"
   },
   {
     "id": "ETH",
     "nombre": "Ethereum",
     "tipo": "Cripto",
-    "precio": 1522.14,
+    "precio": 1528.89,
     "divisa": "EUR",
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": "CoinGecko"
   },
   {
     "id": "SOL",
     "nombre": "Solana",
     "tipo": "Cripto",
-    "precio": 65.72,
+    "precio": 66.5,
     "divisa": "EUR",
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": "CoinGecko"
   },
   {
     "id": "XRP",
     "nombre": "XRP",
     "tipo": "Cripto",
-    "precio": 0.8615,
+    "precio": 0.8648,
     "divisa": "EUR",
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": "CoinGecko"
   },
   {
     "id": "LINK",
     "nombre": "Chainlink",
     "tipo": "Cripto",
-    "precio": 8.32,
+    "precio": 8.47,
     "divisa": "EUR",
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": "CoinGecko"
   },
   {
     "id": "RENDER",
     "nombre": "Render",
     "tipo": "Cripto",
-    "precio": 1.18,
+    "precio": 1.2,
     "divisa": "EUR",
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": "CoinGecko"
   },
   {
     "id": "EURCAD",
     "nombre": "Dólares canadienses por euro",
     "tipo": "Divisa",
-    "precio": 1.5569,
+    "precio": 1.5541,
     "divisa": "CAD",
     "fecha": "2026-11-30",
     "fuente": "Yahoo Finance"
@@ -111,7 +111,7 @@
     "id": "EURUSD",
     "nombre": "Dólares estadounidenses por euro",
     "tipo": "Divisa",
-    "precio": 1.0904,
+    "precio": 1.0889,
     "divisa": "USD",
     "fecha": "2026-11-30",
     "fuente": "Yahoo Finance"
