@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T00:34:27+01:00",
+  "actualizado": "2026-12-01T15:49:17+01:00",
   "regla": "Compra en caída: entrada solo si el último cierre está al menos un 20 % por debajo del cierre más alto del último año y es más alto que los cierres de las 3 sesiones anteriores (ha dejado de caer). Stop orientativo: el mínimo de las últimas 10 sesiones, pero nunca más de un 8 % por debajo del cierre. La media de 200 sesiones es solo una referencia de hasta dónde suele llegar un rebote. El crecimiento del negocio, la valoración y la fecha de resultados se comprueban aparte.",
   "nota": "Calculado con cierres diarios sin ajustar por dividendos (como los gráficos del bróker), solo con sesiones ya cerradas. 'en_curso' es el precio de la sesión abierta, si la hay. 'stop_orientativo' supone entrar al último cierre.",
   "valores": [
@@ -27,7 +27,11 @@
       "distancia_stop": -0.08,
       "media_200": 202.5,
       "distancia_media_200": -0.2467,
-      "fuente": "Yahoo Finance (NVDA)"
+      "fuente": "Yahoo Finance (NVDA)",
+      "en_curso": {
+        "fecha": "2026-12-01",
+        "precio": 158.09
+      }
     },
     {
       "id": "ES0177542018",
@@ -35,25 +39,29 @@
       "simbolo": "IAG.MC",
       "mercado": "Bolsa de Madrid",
       "divisa": "EUR",
-      "fecha": "2026-11-27",
-      "cierre": 5.318,
-      "cambio_1d": 0.0083,
-      "cambio_5d": 0.0153,
-      "cambio_20d": 0.1004,
+      "fecha": "2026-11-30",
+      "cierre": 5.326,
+      "cambio_1d": 0.0015,
+      "cambio_5d": -0.0195,
+      "cambio_20d": 0.0635,
       "max_52s": 5.664,
       "fecha_max_52s": "2026-07-06",
-      "caida_desde_max_52s": 0.0611,
+      "caida_desde_max_52s": 0.0597,
       "en_caida": false,
-      "max_3_previo": 5.344,
-      "giro": false,
+      "max_3_previo": 5.318,
+      "giro": true,
       "senal_entrada": false,
-      "rebote_desde_minimo_20": 0.0647,
+      "rebote_desde_minimo_20": 0.0663,
       "min_10": 5.206,
       "stop_orientativo": 5.206,
-      "distancia_stop": -0.0211,
-      "media_200": 4.8881,
-      "distancia_media_200": 0.088,
-      "fuente": "Yahoo Finance (IAG.MC)"
+      "distancia_stop": -0.0225,
+      "media_200": 4.8893,
+      "distancia_media_200": 0.0893,
+      "fuente": "Yahoo Finance (IAG.MC)",
+      "en_curso": {
+        "fecha": "2026-12-01",
+        "precio": 5.326
+      }
     },
     {
       "id": "ES0109067019",
@@ -61,25 +69,29 @@
       "simbolo": "AMS.MC",
       "mercado": "Bolsa de Madrid",
       "divisa": "EUR",
-      "fecha": "2026-11-27",
-      "cierre": 62.76,
-      "cambio_1d": 0.0139,
-      "cambio_5d": 0.0506,
-      "cambio_20d": 0.1057,
+      "fecha": "2026-11-30",
+      "cierre": 63.12,
+      "cambio_1d": 0.0057,
+      "cambio_5d": 0.0545,
+      "cambio_20d": 0.0626,
       "max_52s": 65.28,
       "fecha_max_52s": "2026-01-08",
-      "caida_desde_max_52s": 0.0386,
+      "caida_desde_max_52s": 0.0331,
       "en_caida": false,
-      "max_3_previo": 61.9,
+      "max_3_previo": 62.76,
       "giro": true,
       "senal_entrada": false,
-      "rebote_desde_minimo_20": 0.0721,
+      "rebote_desde_minimo_20": 0.0782,
       "min_10": 59.5,
       "stop_orientativo": 59.5,
-      "distancia_stop": -0.0519,
-      "media_200": 53.5168,
-      "distancia_media_200": 0.1727,
-      "fuente": "Yahoo Finance (AMS.MC)"
+      "distancia_stop": -0.0574,
+      "media_200": 53.593,
+      "distancia_media_200": 0.1778,
+      "fuente": "Yahoo Finance (AMS.MC)",
+      "en_curso": {
+        "fecha": "2026-12-01",
+        "precio": 62.32
+      }
     },
     {
       "id": "ES0173516115",
@@ -87,25 +99,29 @@
       "simbolo": "REP.MC",
       "mercado": "Bolsa de Madrid",
       "divisa": "EUR",
-      "fecha": "2026-11-27",
-      "cierre": 27.8,
-      "cambio_1d": 0.0102,
-      "cambio_5d": -0.0232,
-      "cambio_20d": -0.0953,
+      "fecha": "2026-11-30",
+      "cierre": 28.53,
+      "cambio_1d": 0.0263,
+      "cambio_5d": 0.0255,
+      "cambio_20d": -0.048,
       "max_52s": 31.54,
       "fecha_max_52s": "2026-09-24",
-      "caida_desde_max_52s": 0.1186,
+      "caida_desde_max_52s": 0.0954,
       "en_caida": false,
-      "max_3_previo": 27.97,
-      "giro": false,
+      "max_3_previo": 27.8,
+      "giro": true,
       "senal_entrada": false,
-      "rebote_desde_minimo_20": 0.0168,
+      "rebote_desde_minimo_20": 0.0435,
       "min_10": 27.3,
       "stop_orientativo": 27.3,
-      "distancia_stop": -0.018,
-      "media_200": 25.0467,
-      "distancia_media_200": 0.1099,
-      "fuente": "Yahoo Finance (REP.MC)"
+      "distancia_stop": -0.0431,
+      "media_200": 25.1012,
+      "distancia_media_200": 0.1366,
+      "fuente": "Yahoo Finance (REP.MC)",
+      "en_curso": {
+        "fecha": "2026-12-01",
+        "precio": 29.05
+      }
     },
     {
       "id": "ES0118594417",
@@ -113,25 +129,29 @@
       "simbolo": "IDR.MC",
       "mercado": "Bolsa de Madrid",
       "divisa": "EUR",
-      "fecha": "2026-11-27",
-      "cierre": 57.38,
-      "cambio_1d": 0.012,
-      "cambio_5d": 0.1552,
-      "cambio_20d": -0.1018,
+      "fecha": "2026-11-30",
+      "cierre": 58.56,
+      "cambio_1d": 0.0206,
+      "cambio_5d": 0.1362,
+      "cambio_20d": -0.0943,
       "max_52s": 65.4,
       "fecha_max_52s": "2026-10-29",
-      "caida_desde_max_52s": 0.1226,
+      "caida_desde_max_52s": 0.1046,
       "en_caida": false,
-      "max_3_previo": 56.7,
+      "max_3_previo": 57.38,
       "giro": true,
       "senal_entrada": false,
-      "rebote_desde_minimo_20": 0.1552,
+      "rebote_desde_minimo_20": 0.179,
       "min_10": 49.34,
-      "stop_orientativo": 52.7896,
+      "stop_orientativo": 53.8752,
       "distancia_stop": -0.08,
-      "media_200": 56.0183,
-      "distancia_media_200": 0.0243,
-      "fuente": "Yahoo Finance (IDR.MC)"
+      "media_200": 56.0441,
+      "distancia_media_200": 0.0449,
+      "fuente": "Yahoo Finance (IDR.MC)",
+      "en_curso": {
+        "fecha": "2026-12-01",
+        "precio": 59.8
+      }
     },
     {
       "id": "JE00BN574F90",
@@ -157,7 +177,11 @@
       "distancia_stop": -0.0274,
       "media_200": 1046.97,
       "distancia_media_200": 0.0573,
-      "fuente": "Yahoo Finance (WIZZ.L)"
+      "fuente": "Yahoo Finance (WIZZ.L)",
+      "en_curso": {
+        "fecha": "2026-12-01",
+        "precio": 1102.0
+      }
     }
   ],
   "fallos": []
