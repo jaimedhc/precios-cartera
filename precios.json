@@ -3,117 +3,117 @@
     "id": "IE00BYX5NX33",
     "nombre": "Fidelity MSCI World",
     "tipo": "Fondo",
-    "precio": 14.48,
+    "precio": 14.54,
     "divisa": "EUR",
-    "fecha": "2026-12-01",
+    "fecha": "2026-12-02",
     "fuente": "FT Markets"
   },
   {
     "id": "LU0625737910",
     "nombre": "Pictet China Index",
     "tipo": "Fondo",
-    "precio": 124.1,
+    "precio": 122.53,
     "divisa": "EUR",
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-02",
     "fuente": "FT Markets"
   },
   {
     "id": "LU0171305526",
     "nombre": "BlackRock World Gold",
     "tipo": "Fondo",
-    "precio": 85.835,
+    "precio": 88.786,
     "divisa": "EUR",
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "fuente": "Yahoo Finance"
   },
   {
     "id": "IE000QAZP7L2",
     "nombre": "iShares Emerging Markets (S Acc EUR)",
     "tipo": "Fondo",
-    "precio": 13.22,
+    "precio": 13.24,
     "divisa": "EUR",
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-02",
     "fuente": "FT Markets"
   },
   {
     "id": "IE00B43VDT70",
     "nombre": "Plata física (ETC)",
     "tipo": "ETC",
-    "precio": 38.41,
+    "precio": 40.69,
     "divisa": "EUR",
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "fuente": "Yahoo Finance"
   },
   {
     "id": "CA2548481043",
     "nombre": "District Metals",
     "tipo": "Acción",
-    "precio": 0.305,
+    "precio": 0.278,
     "divisa": "CAD",
-    "fecha": "2026-12-01",
+    "fecha": "2026-12-03",
     "fuente": "Yahoo Finance"
   },
   {
     "id": "ETH",
     "nombre": "Ethereum",
     "tipo": "Cripto",
-    "precio": 1549.79,
+    "precio": 1469.47,
     "divisa": "EUR",
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "fuente": "CoinGecko"
   },
   {
     "id": "SOL",
     "nombre": "Solana",
     "tipo": "Cripto",
-    "precio": 66.58,
+    "precio": 61.54,
     "divisa": "EUR",
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "fuente": "CoinGecko"
   },
   {
     "id": "XRP",
     "nombre": "XRP",
     "tipo": "Cripto",
-    "precio": 0.8645,
+    "precio": 0.8153,
     "divisa": "EUR",
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "fuente": "CoinGecko"
   },
   {
     "id": "LINK",
     "nombre": "Chainlink",
     "tipo": "Cripto",
-    "precio": 8.27,
+    "precio": 7.99,
     "divisa": "EUR",
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "fuente": "CoinGecko"
   },
   {
     "id": "RENDER",
     "nombre": "Render",
     "tipo": "Cripto",
-    "precio": 1.19,
+    "precio": 1.15,
     "divisa": "EUR",
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "fuente": "CoinGecko"
   },
   {
     "id": "EURCAD",
     "nombre": "Dólares canadienses por euro",
     "tipo": "Divisa",
-    "precio": 1.548,
+    "precio": 1.5431,
     "divisa": "CAD",
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "fuente": "Yahoo Finance"
   },
   {
     "id": "EURUSD",
     "nombre": "Dólares estadounidenses por euro",
     "tipo": "Divisa",
-    "precio": 1.0864,
+    "precio": 1.0815,
     "divisa": "USD",
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "fuente": "Yahoo Finance"
   }
 ]

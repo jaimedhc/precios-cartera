@@ -3,19 +3,19 @@
   "isin": "IE00B4L5Y983",
   "ticker": "EUNL",
   "fuente": "Yahoo Finance (EUNL.DE)",
-  "fecha": "2026-12-01",
-  "cierre": 129.975,
-  "fecha_anterior": "2026-11-30",
-  "cierre_anterior": 128.7,
+  "fecha": "2026-12-02",
+  "cierre": 130.52,
+  "fecha_anterior": "2026-12-01",
+  "cierre_anterior": 129.975,
   "max_52s": 132.25,
   "fecha_max_52s": "2026-10-12",
-  "caida_hoy": 0.0172,
-  "caida_ayer": 0.0268,
+  "caida_hoy": 0.0131,
+  "caida_ayer": 0.0172,
   "nivel_cruzado": null,
   "nota": "Caídas medidas con cierres diarios frente al cierre más alto de las 52 semanas anteriores. 'caida_hoy' usa el último cierre completo y 'caida_ayer' el anterior.",
   "en_curso": {
-    "fecha": "2026-12-02",
-    "precio": 130.195,
-    "caida": 0.0155
+    "fecha": "2026-12-03",
+    "precio": 130.34,
+    "caida": 0.0144
   }
 }
