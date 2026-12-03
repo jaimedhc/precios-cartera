@@ -730,8 +730,8 @@ def serie_yahoo_isin(isin, divisa, sufijos=None, actual=None):
 
 
 def serie_coingecko(id_moneda):
-    """Precio diario en euros del último año según CoinGecko: el de las 00:00 UTC de cada
-    día, que es el que CoinGecko asigna a esa fecha."""
+    """Precio de cierre diario en euros del último año según CoinGecko: el de las 00:00
+    UTC de cada día se guarda como cierre del día anterior. El día en curso no se guarda."""
     datos = get(
         f"https://api.coingecko.com/api/v3/coins/{id_moneda}/market_chart",
         params={"vs_currency": "eur", "days": "365"},
@@ -753,7 +753,10 @@ def serie_coingecko(id_moneda):
             del por_dia[ultimo]
     if not por_dia:
         raise ValueError(f"CoinGecko no devolvió precios de {id_moneda}")
-    return [[dia.isoformat(), redondear(precio)] for dia, (_, precio) in sorted(por_dia.items())]
+    return [
+        [(dia - timedelta(days=1)).isoformat(), redondear(precio)]
+        for dia, (_, precio) in sorted(por_dia.items())
+    ]
 
 
 def serie_activo(activo, actual):

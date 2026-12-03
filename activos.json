@@ -26,8 +26,7 @@
     "divisa": "EUR",
     "fuentes": [
       {"tipo": "ft_fondo", "s": "LU0171305526:EUR"},
-      {"tipo": "yahoo_isin", "isin": "LU0171305526"},
-      {"tipo": "yahoo", "s": "0P0000VHO0.F"}
+      {"tipo": "yahoo_isin", "isin": "LU0171305526"}
     ]
   },
   {

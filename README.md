@@ -26,8 +26,9 @@ Solo hay precios: ninguna cantidad ni importe de la cartera.
 - **Criptomonedas**: CoinGecko; si falla, Kraken.
 - **Cambio euro/dólar canadiense**: si Yahoo falla, tipo de referencia del BCE.
 - **Gráficos** (`graficos.json`): cierres diarios de Yahoo Finance para fondos, ETC,
-  acciones y divisas (solo sesiones ya cerradas), y precio en euros de CoinGecko para
-  las criptomonedas (el de las 00:00 UTC de cada día). Se usan las fuentes de Yahoo y
+  acciones y divisas (solo sesiones ya cerradas), y cierre diario en euros de CoinGecko
+  para las criptomonedas (el precio de las 00:00 UTC, como cierre del día anterior). Se
+  usan las fuentes de Yahoo y
   CoinGecko de `activos.json`, en su orden; si la primera no cubre el año entero, se
   prueban las demás y se usa la que empieza antes. Se descargan en la primera
   ejecución de cada día; los precios nuevos sustituyen a los de la misma fecha y los
