@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T16:29:38+01:00",
+  "actualizado": "2026-12-03T16:46:21+01:00",
   "regla": "Compra en caída: entrada solo si el último cierre está al menos un 20 % por debajo del cierre más alto del último año y es más alto que los cierres de las 3 sesiones anteriores (ha dejado de caer). Stop orientativo: el mínimo de las últimas 10 sesiones, pero nunca más de un 8 % por debajo del cierre. La media de 200 sesiones es solo una referencia de hasta dónde suele llegar un rebote. El crecimiento del negocio, la valoración y la fecha de resultados se comprueban aparte.",
   "nota": "Calculado con cierres diarios sin ajustar por dividendos (como los gráficos del bróker), solo con sesiones ya cerradas. 'en_curso' es el precio de la sesión abierta, si la hay. 'stop_orientativo' supone entrar al último cierre.",
   "valores": [
@@ -30,7 +30,7 @@
       "fuente": "Yahoo Finance (NVDA)",
       "en_curso": {
         "fecha": "2026-12-03",
-        "precio": 148.44
+        "precio": 148.18
       }
     },
     {
@@ -60,7 +60,7 @@
       "fuente": "Yahoo Finance (IAG.MC)",
       "en_curso": {
         "fecha": "2026-12-03",
-        "precio": 5.454
+        "precio": 5.444
       }
     },
     {
@@ -90,7 +90,7 @@
       "fuente": "Yahoo Finance (AMS.MC)",
       "en_curso": {
         "fecha": "2026-12-03",
-        "precio": 62.84
+        "precio": 62.86
       }
     },
     {
@@ -120,7 +120,7 @@
       "fuente": "Yahoo Finance (REP.MC)",
       "en_curso": {
         "fecha": "2026-12-03",
-        "precio": 29.23
+        "precio": 29.13
       }
     },
     {
@@ -150,7 +150,7 @@
       "fuente": "Yahoo Finance (IDR.MC)",
       "en_curso": {
         "fecha": "2026-12-03",
-        "precio": 63.3
+        "precio": 63.58
       }
     },
     {
@@ -180,7 +180,7 @@
       "fuente": "Yahoo Finance (WIZZ.L)",
       "en_curso": {
         "fecha": "2026-12-03",
-        "precio": 1100.0
+        "precio": 1099.0
       }
     }
   ],
