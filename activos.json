@@ -26,7 +26,8 @@
     "divisa": "EUR",
     "fuentes": [
       {"tipo": "ft_fondo", "s": "LU0171305526:EUR"},
-      {"tipo": "yahoo_isin", "isin": "LU0171305526"}
+      {"tipo": "yahoo_isin", "isin": "LU0171305526"},
+      {"tipo": "yahoo", "s": "0P0000VHO0.F"}
     ]
   },
   {
@@ -46,6 +47,7 @@
     "divisa": "EUR",
     "fuentes": [
       {"tipo": "yahoo", "s": "SSLV.MI"},
+      {"tipo": "yahoo", "s": "8PSB.DE"},
       {"tipo": "yahoo", "s": "8PSS.DE"},
       {"tipo": "yahoo", "s": "8PSS.F"},
       {"tipo": "yahoo_isin", "isin": "IE00B43VDT70", "sufijos": [".DE", ".F", ".MI", ".AS", ".PA", ".L", ".SG"]}

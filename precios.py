@@ -671,6 +671,13 @@ def datos_cambios(filas, historial, estado):
 FUENTES_GRAFICOS = ("yahoo", "yahoo_isin", "coingecko")
 GRAFICOS_REINTENTO = timedelta(hours=3)
 GRAFICOS_PAUSA_COINGECKO = 6  # segundos entre consultas, por el límite de su API gratuita
+# Una serie que empieza hace al menos 330 días cubre el año (los fondos no publican
+# valor liquidativo todos los días); si empieza después, se prueban las demás fuentes.
+COBERTURA_COMPLETA = timedelta(days=330)
+
+
+def cubre_el_ano(puntos):
+    return date.fromisoformat(puntos[0][0]) <= ahora().date() - COBERTURA_COMPLETA
 
 
 def serie_yahoo(simbolo, divisa):
@@ -705,14 +712,20 @@ def cuadra_con_precio(puntos, actual):
 
 
 def serie_yahoo_isin(isin, divisa, sufijos=None, actual=None):
-    errores = []
+    errores, mejor = [], None
     for simbolo in simbolos_por_isin(isin, sufijos)[:5]:
         try:
             puntos = serie_yahoo(simbolo, divisa)
             cuadra_con_precio(puntos, actual)
-            return puntos, simbolo
         except Exception as error:  # noqa: BLE001
             errores.append(f"{simbolo}: {str(error)[:150]}")
+            continue
+        if cubre_el_ano(puntos):
+            return puntos, simbolo
+        if mejor is None or puntos[0][0] < mejor[0][0][0]:
+            mejor = (puntos, simbolo)
+    if mejor:
+        return mejor
     raise ValueError("; ".join(errores) or f"sin cotización en {divisa}")
 
 
@@ -745,15 +758,20 @@ def serie_coingecko(id_moneda):
 
 def serie_activo(activo, actual):
     """Último año de precios de un activo con sus fuentes de Yahoo Finance o CoinGecko,
-    en el orden de activos.json. Devuelve los puntos y de dónde salen."""
-    errores = []
+    en el orden de activos.json. Si la primera que funciona no cubre el año entero (un
+    valor que cotiza en esa bolsa desde hace poco), prueba las demás y se queda con la
+    que empieza antes. Devuelve los puntos y de dónde salen."""
+    errores, mejor = [], None
     for fuente in activo["fuentes"]:
         tipo = fuente["tipo"]
         if tipo not in FUENTES_GRAFICOS:
             continue
         try:
             if tipo == "yahoo":
-                puntos, origen = serie_yahoo(fuente["s"], activo["divisa"]), f"Yahoo Finance ({fuente['s']})"
+                puntos = serie_yahoo(fuente["s"], activo["divisa"])
+                if activo.get("tipo") == "Fondo":
+                    cuadra_con_precio(puntos, actual)
+                origen = f"Yahoo Finance ({fuente['s']})"
             elif tipo == "yahoo_isin":
                 puntos, simbolo = serie_yahoo_isin(
                     fuente["isin"], activo["divisa"], fuente.get("sufijos"), actual
@@ -761,9 +779,15 @@ def serie_activo(activo, actual):
                 origen = f"Yahoo Finance ({simbolo})"
             else:
                 puntos, origen = serie_coingecko(fuente["id"]), f"CoinGecko ({fuente['id']})"
-            return puntos, origen
         except Exception as error:  # noqa: BLE001
             errores.append(f"{tipo}: {str(error)[:300]}")
+            continue
+        if cubre_el_ano(puntos):
+            return puntos, origen
+        if mejor is None or puntos[0][0] < mejor[0][0][0]:
+            mejor = (puntos, origen)
+    if mejor:
+        return mejor
     raise ValueError("; ".join(errores) or "no tiene fuente de Yahoo Finance ni de CoinGecko")
 
 
