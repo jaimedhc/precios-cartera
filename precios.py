@@ -2,10 +2,14 @@
 """Actualiza los precios de la cartera.
 
 Lee activos.json y, para cada activo, prueba sus fuentes en orden hasta que
-una funciona. Escribe cuatro ficheros:
+una funciona. Escribe estos ficheros:
 
 - precios.json: último precio de cada activo, con el mismo formato que el
   panel de Claude (id, nombre, tipo, precio, divisa, fecha, fuente).
+- graficos.json: precio de cada día del último año de cada activo, en
+  {"series": {id: [[fecha, precio], ...]}}. Yahoo Finance para fondos, ETC,
+  acciones y divisas; CoinGecko en euros para las criptomonedas. Se descarga
+  una vez al día y nunca borra días ya guardados.
 - msci.json: cierres del iShares Core MSCI World (EUNL, Xetra) y su caída
   desde el cierre más alto de 52 semanas, para el aviso de recompra.
 - vigilancia.json: para cada valor de vigilancia_lista.json, los datos de la
@@ -662,6 +666,194 @@ def datos_cambios(filas, historial, estado):
     }
 
 
+# ---------------------------------------------------------------- gráficos (último año)
+
+FUENTES_GRAFICOS = ("yahoo", "yahoo_isin", "coingecko")
+GRAFICOS_REINTENTO = timedelta(hours=3)
+GRAFICOS_PAUSA_COINGECKO = 6  # segundos entre consultas, por el límite de su API gratuita
+
+
+def serie_yahoo(simbolo, divisa):
+    """Cierres diarios del último año en Yahoo Finance, solo de sesiones ya cerradas."""
+    tabla, meta = historial_yahoo(simbolo, periodo="1y")
+    moneda = meta.get("currency") or None
+    if moneda and moneda.upper() != divisa.upper():
+        raise ValueError(f"cotiza en {moneda}, esperaba {divisa}")
+    cierres = {}
+    for indice, cierre in zip(tabla.index, tabla["Close"]):
+        if float(cierre) > 0:
+            cierres[indice.date()] = float(cierre)
+    if cierres:
+        ultimo = max(cierres)
+        if not sesion_terminada(ultimo, meta):
+            del cierres[ultimo]
+    if not cierres:
+        raise ValueError(f"Yahoo no tiene cierres de {simbolo}")
+    return [[dia.isoformat(), redondear(precio)] for dia, precio in sorted(cierres.items())]
+
+
+def cuadra_con_precio(puntos, actual):
+    """Descarta una serie cuyo último precio se aleja más de un 25 % del precio actual del
+    activo: en una búsqueda por ISIN suele ser otra clase del fondo u otro valor."""
+    if not puntos or not actual or not actual.get("precio"):
+        return
+    ultimo = puntos[-1][1]
+    if abs(ultimo / float(actual["precio"]) - 1) > 0.25:
+        raise ValueError(
+            f"su último precio ({ultimo}) no cuadra con el actual ({actual['precio']})"
+        )
+
+
+def serie_yahoo_isin(isin, divisa, sufijos=None, actual=None):
+    errores = []
+    for simbolo in simbolos_por_isin(isin, sufijos)[:5]:
+        try:
+            puntos = serie_yahoo(simbolo, divisa)
+            cuadra_con_precio(puntos, actual)
+            return puntos, simbolo
+        except Exception as error:  # noqa: BLE001
+            errores.append(f"{simbolo}: {str(error)[:150]}")
+    raise ValueError("; ".join(errores) or f"sin cotización en {divisa}")
+
+
+def serie_coingecko(id_moneda):
+    """Precio diario en euros del último año según CoinGecko: el de las 00:00 UTC de cada
+    día, que es el que CoinGecko asigna a esa fecha."""
+    datos = get(
+        f"https://api.coingecko.com/api/v3/coins/{id_moneda}/market_chart",
+        params={"vs_currency": "eur", "days": "365"},
+    ).json()
+    por_dia = {}
+    for marca, precio in datos.get("prices") or []:
+        if precio is None or float(precio) <= 0:
+            continue
+        instante = datetime.fromtimestamp(marca / 1000, tz=timezone.utc)
+        dia = instante.date()
+        if dia not in por_dia or instante < por_dia[dia][0]:
+            por_dia[dia] = (instante, float(precio))
+    if por_dia:
+        # El último punto de CoinGecko es el precio de ahora: si ese día no tiene aún
+        # el de las 00:00, no se guarda (llegará en la descarga siguiente).
+        ultimo = max(por_dia)
+        medianoche = datetime(ultimo.year, ultimo.month, ultimo.day, tzinfo=timezone.utc)
+        if por_dia[ultimo][0] - medianoche > timedelta(hours=1):
+            del por_dia[ultimo]
+    if not por_dia:
+        raise ValueError(f"CoinGecko no devolvió precios de {id_moneda}")
+    return [[dia.isoformat(), redondear(precio)] for dia, (_, precio) in sorted(por_dia.items())]
+
+
+def serie_activo(activo, actual):
+    """Último año de precios de un activo con sus fuentes de Yahoo Finance o CoinGecko,
+    en el orden de activos.json. Devuelve los puntos y de dónde salen."""
+    errores = []
+    for fuente in activo["fuentes"]:
+        tipo = fuente["tipo"]
+        if tipo not in FUENTES_GRAFICOS:
+            continue
+        try:
+            if tipo == "yahoo":
+                puntos, origen = serie_yahoo(fuente["s"], activo["divisa"]), f"Yahoo Finance ({fuente['s']})"
+            elif tipo == "yahoo_isin":
+                puntos, simbolo = serie_yahoo_isin(
+                    fuente["isin"], activo["divisa"], fuente.get("sufijos"), actual
+                )
+                origen = f"Yahoo Finance ({simbolo})"
+            else:
+                puntos, origen = serie_coingecko(fuente["id"]), f"CoinGecko ({fuente['id']})"
+            return puntos, origen
+        except Exception as error:  # noqa: BLE001
+            errores.append(f"{tipo}: {str(error)[:300]}")
+    raise ValueError("; ".join(errores) or "no tiene fuente de Yahoo Finance ni de CoinGecko")
+
+
+def fusionar_serie(guardada, nueva):
+    """Los precios nuevos sustituyen a los guardados de la misma fecha; el resto de días
+    guardados se conserva siempre."""
+    puntos = {fecha: precio for fecha, precio in guardada}
+    puntos.update({fecha: precio for fecha, precio in nueva})
+    return [[fecha, puntos[fecha]] for fecha in sorted(puntos)]
+
+
+def escribir_graficos(series):
+    """graficos.json con un punto por línea, para que los cambios de cada día se lean
+    bien en el historial de git."""
+    lineas = ["{", '  "series": {']
+    ids = list(series)
+    for i, id_activo in enumerate(ids):
+        puntos = series[id_activo]
+        lineas.append(f"    {json.dumps(id_activo, ensure_ascii=False)}: [")
+        for j, punto in enumerate(puntos):
+            coma = "," if j < len(puntos) - 1 else ""
+            lineas.append(f"      {json.dumps(punto, ensure_ascii=False)}{coma}")
+        lineas.append("    ]" + ("," if i < len(ids) - 1 else ""))
+    lineas += ["  }", "}"]
+    (BASE / "graficos.json").write_text("\n".join(lineas) + "\n", encoding="utf-8")
+
+
+def actualizar_graficos(activos, filas, previo):
+    """Una vez al día (hora de Madrid), añade a graficos.json el último año de precios de
+    cada activo. Si un activo falla, se reintenta ese mismo día cada 3 horas.
+
+    Devuelve el estado de los gráficos para estado.json, o None si hoy no queda nada
+    por descargar."""
+    momento = ahora()
+    hoy = momento.date().isoformat()
+    if not isinstance(previo, dict) or previo.get("fecha") != hoy:
+        previo = {}
+    hechos = dict(previo.get("activos") or {})
+    pendientes = []
+    for activo in activos:
+        info = hechos.get(activo["id"])
+        if info is None:
+            pendientes.append(activo)
+        elif not info.get("ok"):
+            try:
+                intento = datetime.fromisoformat(info["intento"])
+            except (KeyError, TypeError, ValueError):
+                intento = None
+            if intento is None or momento - intento >= GRAFICOS_REINTENTO:
+                pendientes.append(activo)
+    if not pendientes:
+        return None
+
+    guardado = leer_json("graficos.json", {})
+    series = dict(guardado.get("series") or {}) if isinstance(guardado, dict) else {}
+    actuales = {fila["id"]: fila for fila in filas}
+    for activo in pendientes:
+        try:
+            puntos, origen = serie_activo(activo, actuales.get(activo["id"]))
+            series[activo["id"]] = fusionar_serie(series.get(activo["id"], []), puntos)
+            hechos[activo["id"]] = {
+                "ok": True,
+                "fuente": origen,
+                "intento": momento.isoformat(),
+                "descargados": len(puntos),
+                "desde": puntos[0][0],
+                "hasta": puntos[-1][0],
+                "guardados": len(series[activo["id"]]),
+            }
+        except Exception as error:  # noqa: BLE001
+            hechos[activo["id"]] = {
+                "ok": False,
+                "intento": momento.isoformat(),
+                "fallo": str(error)[:300],
+            }
+        cripto = any(f["tipo"] == "coingecko" for f in activo["fuentes"])
+        time.sleep(GRAFICOS_PAUSA_COINGECKO if cripto else 1)
+
+    if series:
+        orden = [a["id"] for a in activos if a["id"] in series]
+        orden += sorted(i for i in series if i not in orden)
+        escribir_graficos({i: series[i] for i in orden})
+    return {
+        "fecha": hoy,
+        "actualizado": momento.isoformat(),
+        "intentados": [a["id"] for a in pendientes],
+        "activos": hechos,
+    }
+
+
 # ---------------------------------------------------------------- escáner de oportunidades
 
 ESCANER_HORAS = 6
@@ -788,6 +980,7 @@ def escanear_universo():
 def main():
     activos = leer_json("activos.json", [])
     anteriores = {fila["id"]: fila for fila in leer_json("precios.json", [])}
+    estado_previo = leer_json("estado.json", {})
     estado = {"actualizado": None, "activos": {}, "errores": []}
 
     filas = actualizar_activos(activos, anteriores, estado)
@@ -799,6 +992,22 @@ def main():
         escribir_json("cambios.json", datos_cambios(filas, historial, estado))
     except Exception as error:  # noqa: BLE001
         estado["errores"].append(f"Cambios: {error}")
+
+    graficos_previo = estado_previo.get("graficos") if isinstance(estado_previo, dict) else None
+    try:
+        graficos = actualizar_graficos(activos, filas, graficos_previo)
+    except Exception as error:  # noqa: BLE001
+        graficos = None
+        estado["errores"].append(f"Gráficos: {error}")
+    if graficos is not None:
+        estado["graficos"] = graficos
+        estado["errores"].extend(
+            f"Gráficos: {id_activo}: {graficos['activos'][id_activo]['fallo']}"
+            for id_activo in graficos["intentados"]
+            if not graficos["activos"][id_activo].get("ok")
+        )
+    elif graficos_previo:
+        estado["graficos"] = graficos_previo
 
     try:
         escribir_json("msci.json", datos_msci())

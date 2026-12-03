@@ -14,6 +14,7 @@ actualizar el panel de la cartera.
 | `escaner.json` | Cada 6 horas, las empresas de `universo.json` (Nasdaq 100, grandes de NYSE, IBEX 35 y DAX 40) que están al menos un 20 % por debajo de su máximo de 52 semanas, con las que ya han dejado de caer primero. |
 | `cambios.json` | Variación de cada activo: en 24 horas para las criptomonedas (CoinGecko) y frente al último precio del día anterior para el resto. |
 | `historial.json` | Último precio de cada día de cada activo, de los últimos 15 días. Sirve para calcular `cambios.json`. |
+| `graficos.json` | Precio de cada día del último año de cada activo de `activos.json`, en el formato `{"series": {id: [[fecha, precio], ...]}}`, para los gráficos del panel. Se descarga una vez al día y nunca borra días ya guardados. |
 | `estado.json` | De dónde salió cada precio, a qué hora y qué fuentes fallaron. |
 
 Solo hay precios: ninguna cantidad ni importe de la cartera.
@@ -24,6 +25,12 @@ Solo hay precios: ninguna cantidad ni importe de la cartera.
 - **Plata física (ETC)**, **District Metals** y el **cambio euro/dólar canadiense**: Yahoo Finance (con unos 15 minutos de retraso).
 - **Criptomonedas**: CoinGecko; si falla, Kraken.
 - **Cambio euro/dólar canadiense**: si Yahoo falla, tipo de referencia del BCE.
+- **Gráficos** (`graficos.json`): cierres diarios de Yahoo Finance para fondos, ETC,
+  acciones y divisas (solo sesiones ya cerradas), y precio en euros de CoinGecko para
+  las criptomonedas (el de las 00:00 UTC de cada día). Se descargan en la primera
+  ejecución de cada día; los precios nuevos sustituyen a los de la misma fecha y los
+  demás días se conservan. Si un activo falla, se reintenta cada 3 horas ese mismo día
+  (en `estado.json`, apartado `graficos`, se ve de dónde salió cada serie y qué falló).
 
 Si todas las fuentes de un activo fallan, se conserva el precio anterior. Nunca se
 sustituye un precio por otro más antiguo, y un salto de más del 50 % frente a un
