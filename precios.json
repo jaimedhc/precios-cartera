@@ -57,7 +57,7 @@
     "id": "ETH",
     "nombre": "Ethereum",
     "tipo": "Cripto",
-    "precio": 1283.66,
+    "precio": 1327.35,
     "divisa": "EUR",
     "fecha": "2026-12-06",
     "fuente": "CoinGecko"
@@ -66,7 +66,7 @@
     "id": "SOL",
     "nombre": "Solana",
     "tipo": "Cripto",
-    "precio": 54.35,
+    "precio": 56.98,
     "divisa": "EUR",
     "fecha": "2026-12-06",
     "fuente": "CoinGecko"
@@ -75,7 +75,7 @@
     "id": "XRP",
     "nombre": "XRP",
     "tipo": "Cripto",
-    "precio": 0.6835,
+    "precio": 0.7198,
     "divisa": "EUR",
     "fecha": "2026-12-06",
     "fuente": "CoinGecko"
@@ -84,7 +84,7 @@
     "id": "LINK",
     "nombre": "Chainlink",
     "tipo": "Cripto",
-    "precio": 6.78,
+    "precio": 7.07,
     "divisa": "EUR",
     "fecha": "2026-12-06",
     "fuente": "CoinGecko"
@@ -93,7 +93,7 @@
     "id": "RENDER",
     "nombre": "Render",
     "tipo": "Cripto",
-    "precio": 0.9233,
+    "precio": 0.99,
     "divisa": "EUR",
     "fecha": "2026-12-06",
     "fuente": "CoinGecko"
@@ -104,7 +104,7 @@
     "tipo": "Divisa",
     "precio": 1.541,
     "divisa": "CAD",
-    "fecha": "2026-12-05",
+    "fecha": "2026-12-06",
     "fuente": "Yahoo Finance"
   },
   {

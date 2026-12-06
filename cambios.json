@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T07:16:19+01:00",
+  "actualizado": "2026-12-06T16:54:17+01:00",
   "nota": "'cambio' en tanto por uno. Base '24h': variación de las últimas 24 horas según CoinGecko. Base 'día anterior': frente al último precio del día anterior que tiene el programa (valor liquidativo anterior en los fondos, cierre anterior en las acciones y el ETC).",
   "activos": [
     {
@@ -78,60 +78,60 @@
       "id": "ETH",
       "nombre": "Ethereum",
       "tipo": "Cripto",
-      "precio": 1283.66,
+      "precio": 1327.35,
       "divisa": "EUR",
       "fecha": "2026-12-06",
-      "cambio": -0.0104,
+      "cambio": 0.1174,
       "base": "24h",
-      "precio_anterior": 1297.15,
+      "precio_anterior": 1187.89,
       "fecha_anterior": null
     },
     {
       "id": "SOL",
       "nombre": "Solana",
       "tipo": "Cripto",
-      "precio": 54.35,
+      "precio": 56.98,
       "divisa": "EUR",
       "fecha": "2026-12-06",
-      "cambio": 0.0223,
+      "cambio": 0.1393,
       "base": "24h",
-      "precio_anterior": 53.1644,
+      "precio_anterior": 50.0132,
       "fecha_anterior": null
     },
     {
       "id": "XRP",
       "nombre": "XRP",
       "tipo": "Cripto",
-      "precio": 0.6835,
+      "precio": 0.7198,
       "divisa": "EUR",
       "fecha": "2026-12-06",
-      "cambio": -0.0025,
+      "cambio": 0.101,
       "base": "24h",
-      "precio_anterior": 0.6852,
+      "precio_anterior": 0.6538,
       "fecha_anterior": null
     },
     {
       "id": "LINK",
       "nombre": "Chainlink",
       "tipo": "Cripto",
-      "precio": 6.78,
+      "precio": 7.07,
       "divisa": "EUR",
       "fecha": "2026-12-06",
-      "cambio": -0.0238,
+      "cambio": 0.0993,
       "base": "24h",
-      "precio_anterior": 6.9453,
+      "precio_anterior": 6.4314,
       "fecha_anterior": null
     },
     {
       "id": "RENDER",
       "nombre": "Render",
       "tipo": "Cripto",
-      "precio": 0.9233,
+      "precio": 0.99,
       "divisa": "EUR",
       "fecha": "2026-12-06",
-      "cambio": -0.0623,
+      "cambio": 0.1027,
       "base": "24h",
-      "precio_anterior": 0.9846,
+      "precio_anterior": 0.8978,
       "fecha_anterior": null
     },
     {
@@ -140,11 +140,11 @@
       "tipo": "Divisa",
       "precio": 1.541,
       "divisa": "CAD",
-      "fecha": "2026-12-05",
-      "cambio": 0.0003,
+      "fecha": "2026-12-06",
+      "cambio": 0.0,
       "base": "día anterior",
-      "precio_anterior": 1.5406,
-      "fecha_anterior": "2026-12-04"
+      "precio_anterior": 1.541,
+      "fecha_anterior": "2026-12-05"
     },
     {
       "id": "EURUSD",
