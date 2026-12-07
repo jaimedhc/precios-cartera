@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T05:04:55+01:00",
+  "actualizado": "2026-12-07T16:59:52+01:00",
   "regla": "Compra en caída: entrada solo si el último cierre está al menos un 20 % por debajo del cierre más alto del último año y es más alto que los cierres de las 3 sesiones anteriores (ha dejado de caer). Stop orientativo: el mínimo de las últimas 10 sesiones, pero nunca más de un 8 % por debajo del cierre. La media de 200 sesiones es solo una referencia de hasta dónde suele llegar un rebote. El crecimiento del negocio, la valoración y la fecha de resultados se comprueban aparte.",
   "nota": "Calculado con cierres diarios sin ajustar por dividendos (como los gráficos del bróker), solo con sesiones ya cerradas. 'en_curso' es el precio de la sesión abierta, si la hay. 'stop_orientativo' supone entrar al último cierre.",
   "valores": [
@@ -27,7 +27,11 @@
       "distancia_stop": -0.08,
       "media_200": 201.77,
       "distancia_media_200": -0.3121,
-      "fuente": "Yahoo Finance (NVDA)"
+      "fuente": "Yahoo Finance (NVDA)",
+      "en_curso": {
+        "fecha": "2026-12-07",
+        "precio": 132.26
+      }
     },
     {
       "id": "ES0177542018",
@@ -53,7 +57,11 @@
       "distancia_stop": -0.0388,
       "media_200": 4.8986,
       "distancia_media_200": 0.1056,
-      "fuente": "Yahoo Finance (IAG.MC)"
+      "fuente": "Yahoo Finance (IAG.MC)",
+      "en_curso": {
+        "fecha": "2026-12-07",
+        "precio": 5.426
+      }
     },
     {
       "id": "ES0109067019",
@@ -79,7 +87,11 @@
       "distancia_stop": -0.0582,
       "media_200": 53.8917,
       "distancia_media_200": 0.1731,
-      "fuente": "Yahoo Finance (AMS.MC)"
+      "fuente": "Yahoo Finance (AMS.MC)",
+      "en_curso": {
+        "fecha": "2026-12-07",
+        "precio": 63.56
+      }
     },
     {
       "id": "ES0173516115",
@@ -105,7 +117,11 @@
       "distancia_stop": -0.0511,
       "media_200": 25.3121,
       "distancia_media_200": 0.1366,
-      "fuente": "Yahoo Finance (REP.MC)"
+      "fuente": "Yahoo Finance (REP.MC)",
+      "en_curso": {
+        "fecha": "2026-12-07",
+        "precio": 28.91
+      }
     },
     {
       "id": "ES0118594417",
@@ -131,7 +147,11 @@
       "distancia_stop": -0.08,
       "media_200": 56.2527,
       "distancia_media_200": 0.1726,
-      "fuente": "Yahoo Finance (IDR.MC)"
+      "fuente": "Yahoo Finance (IDR.MC)",
+      "en_curso": {
+        "fecha": "2026-12-07",
+        "precio": 66.3
+      }
     },
     {
       "id": "JE00BN574F90",
@@ -157,7 +177,11 @@
       "distancia_stop": -0.0327,
       "media_200": 1041.91,
       "distancia_media_200": 0.0682,
-      "fuente": "Yahoo Finance (WIZZ.L)"
+      "fuente": "Yahoo Finance (WIZZ.L)",
+      "en_curso": {
+        "fecha": "2026-12-07",
+        "precio": 1115.0
+      }
     }
   ],
   "fallos": []
