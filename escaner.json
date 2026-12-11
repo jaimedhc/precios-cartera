@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T23:05:54+01:00",
+  "actualizado": "2026-12-11T12:44:00+01:00",
   "firma": "289a809e76fe",
   "regla": "Compra en caída: entrada solo si el último cierre está al menos un 20 % por debajo del cierre más alto del último año y es más alto que los cierres de las 3 sesiones anteriores (ha dejado de caer). Stop orientativo: el mínimo de las últimas 10 sesiones, pero nunca más de un 8 % por debajo del cierre. La media de 200 sesiones es solo una referencia de hasta dónde suele llegar un rebote. El crecimiento del negocio, la valoración y la fecha de resultados se comprueban aparte.",
   "nota": "Solo aparecen los valores al menos un 20 % por debajo de su cierre más alto de 52 semanas. 'senal_entrada': ha dejado de caer (cierra por encima de los cierres de las 3 sesiones anteriores). Antes de proponer uno hay que comprobar aparte que la empresa crece, que está barata frente a lo esperado y que no presenta resultados en 3 días hábiles. 'rebote_desde_minimo_20': cuánto ha subido desde el cierre más bajo de las últimas 20 sesiones.",
@@ -287,8 +287,8 @@
       "max_3_previo": 57.55,
       "senal_entrada": false,
       "rebote_desde_minimo_20": 0.039,
-      "stop_orientativo": 53.195,
-      "distancia_stop": -0.0016,
+      "stop_orientativo": 53.18,
+      "distancia_stop": -0.0019,
       "media_200": 88.2811,
       "distancia_media_200": -0.3965
     },
@@ -458,7 +458,7 @@
       "max_3_previo": 64.49,
       "senal_entrada": false,
       "rebote_desde_minimo_20": 0.0136,
-      "stop_orientativo": 61.415,
+      "stop_orientativo": 61.42,
       "distancia_stop": -0.0041,
       "media_200": 82.6809,
       "distancia_media_200": -0.2541
@@ -659,7 +659,7 @@
       "mercado": "Nasdaq",
       "divisa": "USD",
       "fecha": "2026-12-10",
-      "cierre": 204.01,
+      "cierre": 204.02,
       "cambio_1d": -0.0196,
       "max_52s": 357.53,
       "fecha_max_52s": "2025-12-22",
@@ -838,7 +838,7 @@
       "max_3_previo": 1479.13,
       "senal_entrada": false,
       "rebote_desde_minimo_20": 0.048,
-      "stop_orientativo": 1410.63,
+      "stop_orientativo": 1410.62,
       "distancia_stop": -0.0066,
       "media_200": 1735.02,
       "distancia_media_200": -0.1816
@@ -1047,7 +1047,7 @@
       "max_3_previo": 177.14,
       "senal_entrada": false,
       "rebote_desde_minimo_20": 0.004,
-      "stop_orientativo": 168.6,
+      "stop_orientativo": 168.61,
       "distancia_stop": -0.0009,
       "media_200": 199.96,
       "distancia_media_200": -0.156
@@ -1465,8 +1465,8 @@
       "max_3_previo": 111.46,
       "senal_entrada": false,
       "rebote_desde_minimo_20": 0.0445,
-      "stop_orientativo": 106.22,
-      "distancia_stop": -0.005,
+      "stop_orientativo": 106.18,
+      "distancia_stop": -0.0053,
       "media_200": 117.59,
       "distancia_media_200": -0.0922
     },
@@ -1561,7 +1561,7 @@
       "senal_entrada": false,
       "rebote_desde_minimo_20": 0.047,
       "stop_orientativo": 345.48,
-      "distancia_stop": -0.0015,
+      "distancia_stop": -0.0016,
       "media_200": 373.1,
       "distancia_media_200": -0.0726
     },
@@ -1579,8 +1579,8 @@
       "max_3_previo": 476.88,
       "senal_entrada": false,
       "rebote_desde_minimo_20": 0.0,
-      "stop_orientativo": 440.85,
-      "distancia_stop": -0.0017,
+      "stop_orientativo": 440.65,
+      "distancia_stop": -0.0022,
       "media_200": 448.44,
       "distancia_media_200": -0.0152
     },
