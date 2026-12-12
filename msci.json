@@ -12,10 +12,5 @@
   "caida_hoy": 0.0401,
   "caida_ayer": 0.0297,
   "nivel_cruzado": 0.03,
-  "nota": "Caídas medidas con cierres diarios frente al cierre más alto de las 52 semanas anteriores. 'caida_hoy' usa el último cierre completo y 'caida_ayer' el anterior.",
-  "en_curso": {
-    "fecha": "2026-12-11",
-    "precio": 125.185,
-    "caida": 0.0534
-  }
+  "nota": "Caídas medidas con cierres diarios frente al cierre más alto de las 52 semanas anteriores. 'caida_hoy' usa el último cierre completo y 'caida_ayer' el anterior."
 }
