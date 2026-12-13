@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T21:58:48+01:00",
+  "actualizado": "2026-12-13T10:05:12+01:00",
   "activos": {
     "IE00BYX5NX33": {
       "fallos": [],
@@ -7,7 +7,7 @@
       "fuente": "FT Markets",
       "simbolo": "IE00BYX5NX33:EUR",
       "hora": null,
-      "cambio_vs_anterior": -0.0014
+      "cambio_vs_anterior": 0.0
     },
     "LU0625737910": {
       "fallos": [],
@@ -56,52 +56,52 @@
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "ethereum",
-      "hora": "2026-12-12T21:57:47+01:00",
-      "cambio_24h": 0.0188,
-      "cambio_vs_anterior": 0.0044
+      "hora": "2026-12-13T10:03:05+01:00",
+      "cambio_24h": 0.0138,
+      "cambio_vs_anterior": 0.0134
     },
     "SOL": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "solana",
-      "hora": "2026-12-12T21:57:47+01:00",
-      "cambio_24h": 0.0254,
-      "cambio_vs_anterior": -0.006
+      "hora": "2026-12-13T10:03:22+01:00",
+      "cambio_24h": 0.001,
+      "cambio_vs_anterior": 0.0049
     },
     "XRP": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "ripple",
-      "hora": "2026-12-12T21:57:47+01:00",
-      "cambio_24h": 0.0148,
-      "cambio_vs_anterior": 0.0014
+      "hora": "2026-12-13T10:03:05+01:00",
+      "cambio_24h": 0.0117,
+      "cambio_vs_anterior": 0.0079
     },
     "LINK": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "chainlink",
-      "hora": "2026-12-12T21:57:47+01:00",
-      "cambio_24h": 0.0031,
-      "cambio_vs_anterior": -0.0119
+      "hora": "2026-12-13T10:03:22+01:00",
+      "cambio_24h": -0.0008,
+      "cambio_vs_anterior": 0.0105
     },
     "RENDER": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "render-token",
-      "hora": "2026-12-12T21:57:47+01:00",
-      "cambio_24h": 0.0082,
-      "cambio_vs_anterior": -0.0084
+      "hora": "2026-12-13T10:03:22+01:00",
+      "cambio_24h": 0.0111,
+      "cambio_vs_anterior": 0.0101
     },
     "EURCAD": {
       "fallos": [],
       "ok": true,
       "fuente": "Yahoo Finance",
       "simbolo": "EURCAD=X",
-      "hora": "2026-12-12T06:20:20+01:00",
+      "hora": "2026-12-13T09:49:17+01:00",
       "cambio_vs_anterior": 0.0
     },
     "EURUSD": {
@@ -113,10 +113,13 @@
       "cambio_vs_anterior": 0.0
     }
   },
-  "errores": [],
+  "errores": [
+    "Gráficos: LINK: coingecko: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/coins/chainlink/market_chart?vs_currency=eur&days=365",
+    "Gráficos: RENDER: coingecko: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/coins/render-token/market_chart?vs_currency=eur&days=365"
+  ],
   "graficos": {
-    "fecha": "2026-12-12",
-    "actualizado": "2026-12-12T06:20:41+01:00",
+    "fecha": "2026-12-13",
+    "actualizado": "2026-12-13T10:03:47+01:00",
     "intentados": [
       "IE00BYX5NX33",
       "LU0625737910",
@@ -136,7 +139,7 @@
       "IE00BYX5NX33": {
         "ok": true,
         "fuente": "Yahoo Finance (0P0001CLDK.F)",
-        "intento": "2026-12-12T06:20:41+01:00",
+        "intento": "2026-12-13T10:03:47+01:00",
         "descargados": 253,
         "desde": "2025-12-11",
         "hasta": "2026-12-10",
@@ -145,7 +148,7 @@
       "LU0625737910": {
         "ok": true,
         "fuente": "Yahoo Finance (LU0625737910.LU)",
-        "intento": "2026-12-12T06:20:41+01:00",
+        "intento": "2026-12-13T10:03:47+01:00",
         "descargados": 254,
         "desde": "2025-12-11",
         "hasta": "2026-12-10",
@@ -154,7 +157,7 @@
       "LU0171305526": {
         "ok": true,
         "fuente": "Yahoo Finance (MI9S.F)",
-        "intento": "2026-12-12T06:20:41+01:00",
+        "intento": "2026-12-13T10:03:47+01:00",
         "descargados": 1,
         "desde": "2026-12-11",
         "hasta": "2026-12-11",
@@ -163,7 +166,7 @@
       "IE000QAZP7L2": {
         "ok": true,
         "fuente": "Yahoo Finance (0P0001XF3Z.F)",
-        "intento": "2026-12-12T06:20:41+01:00",
+        "intento": "2026-12-13T10:03:47+01:00",
         "descargados": 240,
         "desde": "2025-12-11",
         "hasta": "2026-12-10",
@@ -172,16 +175,16 @@
       "IE00B43VDT70": {
         "ok": true,
         "fuente": "Yahoo Finance (8PSB.DE)",
-        "intento": "2026-12-12T06:20:41+01:00",
-        "descargados": 252,
+        "intento": "2026-12-13T10:03:47+01:00",
+        "descargados": 253,
         "desde": "2025-12-11",
-        "hasta": "2026-12-10",
-        "guardados": 258
+        "hasta": "2026-12-11",
+        "guardados": 259
       },
       "CA2548481043": {
         "ok": true,
         "fuente": "Yahoo Finance (DMX.V)",
-        "intento": "2026-12-12T06:20:41+01:00",
+        "intento": "2026-12-13T10:03:47+01:00",
         "descargados": 252,
         "desde": "2025-12-11",
         "hasta": "2026-12-11",
@@ -190,52 +193,44 @@
       "ETH": {
         "ok": true,
         "fuente": "CoinGecko (ethereum)",
-        "intento": "2026-12-12T06:20:41+01:00",
+        "intento": "2026-12-13T10:03:47+01:00",
         "descargados": 365,
-        "desde": "2025-12-12",
-        "hasta": "2026-12-11",
-        "guardados": 374
+        "desde": "2025-12-13",
+        "hasta": "2026-12-12",
+        "guardados": 375
       },
       "SOL": {
         "ok": true,
         "fuente": "CoinGecko (solana)",
-        "intento": "2026-12-12T06:20:41+01:00",
+        "intento": "2026-12-13T10:03:47+01:00",
         "descargados": 365,
-        "desde": "2025-12-12",
-        "hasta": "2026-12-11",
-        "guardados": 374
+        "desde": "2025-12-13",
+        "hasta": "2026-12-12",
+        "guardados": 375
       },
       "XRP": {
         "ok": true,
         "fuente": "CoinGecko (ripple)",
-        "intento": "2026-12-12T06:20:41+01:00",
+        "intento": "2026-12-13T10:03:47+01:00",
         "descargados": 365,
-        "desde": "2025-12-12",
-        "hasta": "2026-12-11",
-        "guardados": 374
+        "desde": "2025-12-13",
+        "hasta": "2026-12-12",
+        "guardados": 375
       },
       "LINK": {
-        "ok": true,
-        "fuente": "CoinGecko (chainlink)",
-        "intento": "2026-12-12T06:20:41+01:00",
-        "descargados": 365,
-        "desde": "2025-12-12",
-        "hasta": "2026-12-11",
-        "guardados": 374
+        "ok": false,
+        "intento": "2026-12-13T10:03:47+01:00",
+        "fallo": "coingecko: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/coins/chainlink/market_chart?vs_currency=eur&days=365"
       },
       "RENDER": {
-        "ok": true,
-        "fuente": "CoinGecko (render-token)",
-        "intento": "2026-12-12T06:20:41+01:00",
-        "descargados": 365,
-        "desde": "2025-12-12",
-        "hasta": "2026-12-11",
-        "guardados": 374
+        "ok": false,
+        "intento": "2026-12-13T10:03:47+01:00",
+        "fallo": "coingecko: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/coins/render-token/market_chart?vs_currency=eur&days=365"
       },
       "EURCAD": {
         "ok": true,
         "fuente": "Yahoo Finance (EURCAD=X)",
-        "intento": "2026-12-12T06:20:41+01:00",
+        "intento": "2026-12-13T10:03:47+01:00",
         "descargados": 260,
         "desde": "2025-12-11",
         "hasta": "2026-12-11",
@@ -244,7 +239,7 @@
       "EURUSD": {
         "ok": true,
         "fuente": "Yahoo Finance (EURUSD=X)",
-        "intento": "2026-12-12T06:20:41+01:00",
+        "intento": "2026-12-13T10:03:47+01:00",
         "descargados": 260,
         "desde": "2025-12-11",
         "hasta": "2026-12-11",
