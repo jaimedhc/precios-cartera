@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T19:09:23+01:00",
+  "actualizado": "2026-12-19T22:36:42+01:00",
   "activos": {
     "IE00BYX5NX33": {
       "fallos": [],
@@ -56,45 +56,45 @@
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "ethereum",
-      "hora": "2026-12-19T19:08:36+01:00",
-      "cambio_24h": 0.029,
-      "cambio_vs_anterior": -0.0145
+      "hora": "2026-12-19T22:35:45+01:00",
+      "cambio_24h": 0.0381,
+      "cambio_vs_anterior": 0.0117
     },
     "SOL": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "solana",
-      "hora": "2026-12-19T19:08:24+01:00",
-      "cambio_24h": 0.039,
-      "cambio_vs_anterior": -0.0119
+      "hora": "2026-12-19T22:35:45+01:00",
+      "cambio_24h": 0.0489,
+      "cambio_vs_anterior": 0.0109
     },
     "XRP": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "ripple",
-      "hora": "2026-12-19T19:08:36+01:00",
-      "cambio_24h": 0.0284,
-      "cambio_vs_anterior": -0.0094
+      "hora": "2026-12-19T22:35:45+01:00",
+      "cambio_24h": 0.0335,
+      "cambio_vs_anterior": 0.0091
     },
     "LINK": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "chainlink",
-      "hora": "2026-12-19T19:08:47+01:00",
-      "cambio_24h": 0.0214,
-      "cambio_vs_anterior": -0.0173
+      "hora": "2026-12-19T22:35:45+01:00",
+      "cambio_24h": 0.0232,
+      "cambio_vs_anterior": 0.0027
     },
     "RENDER": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "render-token",
-      "hora": "2026-12-19T19:08:55+01:00",
-      "cambio_24h": 0.0179,
-      "cambio_vs_anterior": -0.0118
+      "hora": "2026-12-19T22:35:45+01:00",
+      "cambio_24h": 0.0407,
+      "cambio_vs_anterior": 0.0159
     },
     "EURCAD": {
       "fallos": [],
@@ -258,5 +258,12 @@
   "vigilancia": {
     "ok": 6,
     "fallos": []
+  },
+  "escaner": {
+    "analizados": 197,
+    "total": 199,
+    "en_caida": 81,
+    "con_senal": 56,
+    "fallos": 2
   }
 }
