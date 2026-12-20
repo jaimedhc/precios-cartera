@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T01:34:01+01:00",
+  "actualizado": "2026-12-20T06:57:09+01:00",
   "activos": {
     "IE00BYX5NX33": {
       "fallos": [],
@@ -56,53 +56,53 @@
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "ethereum",
-      "hora": "2026-12-20T01:32:48+01:00",
-      "cambio_24h": 0.0243,
-      "cambio_vs_anterior": 0.0021
+      "hora": "2026-12-20T06:55:55+01:00",
+      "cambio_24h": -0.0146,
+      "cambio_vs_anterior": -0.0102
     },
     "SOL": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "solana",
-      "hora": "2026-12-20T01:32:56+01:00",
-      "cambio_24h": 0.0231,
-      "cambio_vs_anterior": -0.0014
+      "hora": "2026-12-20T06:55:55+01:00",
+      "cambio_24h": -0.0161,
+      "cambio_vs_anterior": -0.014
     },
     "XRP": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "ripple",
-      "hora": "2026-12-20T01:32:34+01:00",
-      "cambio_24h": 0.0209,
-      "cambio_vs_anterior": -0.0028
+      "hora": "2026-12-20T06:56:10+01:00",
+      "cambio_24h": -0.0152,
+      "cambio_vs_anterior": -0.0125
     },
     "LINK": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "chainlink",
-      "hora": "2026-12-20T01:32:34+01:00",
-      "cambio_24h": -0.0017,
-      "cambio_vs_anterior": -0.0014
+      "hora": "2026-12-20T06:55:55+01:00",
+      "cambio_24h": -0.0222,
+      "cambio_vs_anterior": -0.0054
     },
     "RENDER": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "render-token",
-      "hora": "2026-12-20T01:32:48+01:00",
-      "cambio_24h": 0.034,
-      "cambio_vs_anterior": 0.0039
+      "hora": "2026-12-20T06:56:18+01:00",
+      "cambio_24h": -0.0191,
+      "cambio_vs_anterior": -0.0195
     },
     "EURCAD": {
       "fallos": [],
       "ok": true,
       "fuente": "Yahoo Finance",
       "simbolo": "EURCAD=X",
-      "hora": "2026-12-19T23:00:11+01:00",
-      "cambio_vs_anterior": 0.0001
+      "hora": "2026-12-20T06:50:11+01:00",
+      "cambio_vs_anterior": -0.0001
     },
     "EURUSD": {
       "fallos": [],
@@ -258,5 +258,12 @@
   "vigilancia": {
     "ok": 6,
     "fallos": []
+  },
+  "escaner": {
+    "analizados": 197,
+    "total": 199,
+    "en_caida": 81,
+    "con_senal": 56,
+    "fallos": 2
   }
 }
