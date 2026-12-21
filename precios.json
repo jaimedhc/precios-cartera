@@ -21,7 +21,7 @@
     "id": "LU0171305526",
     "nombre": "BlackRock World Gold",
     "tipo": "Fondo",
-    "precio": 84.196,
+    "precio": 85.341,
     "divisa": "EUR",
     "fecha": "2026-12-21",
     "fuente": "Yahoo Finance"
@@ -39,7 +39,7 @@
     "id": "IE00B43VDT70",
     "nombre": "Plata física (ETC)",
     "tipo": "ETC",
-    "precio": 37.33,
+    "precio": 37.455,
     "divisa": "EUR",
     "fecha": "2026-12-21",
     "fuente": "Yahoo Finance"
@@ -48,7 +48,7 @@
     "id": "CA2548481043",
     "nombre": "District Metals",
     "tipo": "Acción",
-    "precio": 0.245,
+    "precio": 0.25,
     "divisa": "CAD",
     "fecha": "2026-12-21",
     "fuente": "Yahoo Finance"
@@ -57,7 +57,7 @@
     "id": "ETH",
     "nombre": "Ethereum",
     "tipo": "Cripto",
-    "precio": 1380.88,
+    "precio": 1387.64,
     "divisa": "EUR",
     "fecha": "2026-12-21",
     "fuente": "CoinGecko"
@@ -66,7 +66,7 @@
     "id": "SOL",
     "nombre": "Solana",
     "tipo": "Cripto",
-    "precio": 53.86,
+    "precio": 54.16,
     "divisa": "EUR",
     "fecha": "2026-12-21",
     "fuente": "CoinGecko"
@@ -75,7 +75,7 @@
     "id": "XRP",
     "nombre": "XRP",
     "tipo": "Cripto",
-    "precio": 0.6992,
+    "precio": 0.7056,
     "divisa": "EUR",
     "fecha": "2026-12-21",
     "fuente": "CoinGecko"
@@ -93,7 +93,7 @@
     "id": "RENDER",
     "nombre": "Render",
     "tipo": "Cripto",
-    "precio": 0.9438,
+    "precio": 0.9442,
     "divisa": "EUR",
     "fecha": "2026-12-21",
     "fuente": "CoinGecko"
@@ -102,7 +102,7 @@
     "id": "EURCAD",
     "nombre": "Dólares canadienses por euro",
     "tipo": "Divisa",
-    "precio": 1.5409,
+    "precio": 1.5375,
     "divisa": "CAD",
     "fecha": "2026-12-21",
     "fuente": "Yahoo Finance"
@@ -111,7 +111,7 @@
     "id": "EURUSD",
     "nombre": "Dólares estadounidenses por euro",
     "tipo": "Divisa",
-    "precio": 1.0712,
+    "precio": 1.0709,
     "divisa": "USD",
     "fecha": "2026-12-21",
     "fuente": "Yahoo Finance"
