@@ -12,16 +12,16 @@
     "id": "LU0625737910",
     "nombre": "Pictet China Index",
     "tipo": "Fondo",
-    "precio": 122.8,
+    "precio": 123.88,
     "divisa": "EUR",
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-21",
     "fuente": "FT Markets"
   },
   {
     "id": "LU0171305526",
     "nombre": "BlackRock World Gold",
     "tipo": "Fondo",
-    "precio": 83.937,
+    "precio": 84.294,
     "divisa": "EUR",
     "fecha": "2026-12-22",
     "fuente": "Yahoo Finance"
@@ -30,16 +30,16 @@
     "id": "IE000QAZP7L2",
     "nombre": "iShares Emerging Markets (S Acc EUR)",
     "tipo": "Fondo",
-    "precio": 12.9,
+    "precio": 13.1,
     "divisa": "EUR",
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-21",
     "fuente": "FT Markets"
   },
   {
     "id": "IE00B43VDT70",
     "nombre": "Plata física (ETC)",
     "tipo": "ETC",
-    "precio": 36.605,
+    "precio": 36.735,
     "divisa": "EUR",
     "fecha": "2026-12-22",
     "fuente": "Yahoo Finance"
@@ -50,14 +50,14 @@
     "tipo": "Acción",
     "precio": 0.25,
     "divisa": "CAD",
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-22",
     "fuente": "Yahoo Finance"
   },
   {
     "id": "ETH",
     "nombre": "Ethereum",
     "tipo": "Cripto",
-    "precio": 1380.75,
+    "precio": 1366.3,
     "divisa": "EUR",
     "fecha": "2026-12-22",
     "fuente": "CoinGecko"
@@ -66,7 +66,7 @@
     "id": "SOL",
     "nombre": "Solana",
     "tipo": "Cripto",
-    "precio": 54.01,
+    "precio": 53.28,
     "divisa": "EUR",
     "fecha": "2026-12-22",
     "fuente": "CoinGecko"
@@ -75,7 +75,7 @@
     "id": "XRP",
     "nombre": "XRP",
     "tipo": "Cripto",
-    "precio": 0.7006,
+    "precio": 0.6888,
     "divisa": "EUR",
     "fecha": "2026-12-22",
     "fuente": "CoinGecko"
@@ -84,7 +84,7 @@
     "id": "LINK",
     "nombre": "Chainlink",
     "tipo": "Cripto",
-    "precio": 7.16,
+    "precio": 7.0,
     "divisa": "EUR",
     "fecha": "2026-12-22",
     "fuente": "CoinGecko"
@@ -93,7 +93,7 @@
     "id": "RENDER",
     "nombre": "Render",
     "tipo": "Cripto",
-    "precio": 0.9335,
+    "precio": 0.9087,
     "divisa": "EUR",
     "fecha": "2026-12-22",
     "fuente": "CoinGecko"
@@ -102,7 +102,7 @@
     "id": "EURCAD",
     "nombre": "Dólares canadienses por euro",
     "tipo": "Divisa",
-    "precio": 1.5364,
+    "precio": 1.5352,
     "divisa": "CAD",
     "fecha": "2026-12-22",
     "fuente": "Yahoo Finance"

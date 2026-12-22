@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T12:05:27+01:00",
+  "actualizado": "2026-12-22T19:09:06+01:00",
   "activos": {
     "IE00BYX5NX33": {
       "fallos": [],
@@ -7,7 +7,7 @@
       "fuente": "FT Markets",
       "simbolo": "IE00BYX5NX33:EUR",
       "hora": null,
-      "cambio_vs_anterior": 0.0048
+      "cambio_vs_anterior": 0.0
     },
     "LU0625737910": {
       "fallos": [],
@@ -15,7 +15,7 @@
       "fuente": "FT Markets",
       "simbolo": "LU0625737910:EUR",
       "hora": null,
-      "cambio_vs_anterior": 0.0
+      "cambio_vs_anterior": 0.0088
     },
     "LU0171305526": {
       "fallos": [
@@ -24,8 +24,8 @@
       "ok": true,
       "fuente": "Yahoo Finance",
       "simbolo": "MI9S.F",
-      "hora": "2026-12-22T11:03:06+01:00",
-      "cambio_vs_anterior": -0.0165
+      "hora": "2026-12-22T18:28:51+01:00",
+      "cambio_vs_anterior": 0.0043
     },
     "IE000QAZP7L2": {
       "fallos": [],
@@ -33,22 +33,22 @@
       "fuente": "FT Markets",
       "simbolo": "IE000QAZP7L2:EUR",
       "hora": null,
-      "cambio_vs_anterior": 0.0
+      "cambio_vs_anterior": 0.0155
     },
     "IE00B43VDT70": {
       "fallos": [],
       "ok": true,
       "fuente": "Yahoo Finance",
       "simbolo": "SSLV.MI",
-      "hora": "2026-12-22T11:00:22+01:00",
-      "cambio_vs_anterior": -0.0227
+      "hora": "2026-12-22T17:16:47+01:00",
+      "cambio_vs_anterior": 0.0036
     },
     "CA2548481043": {
       "fallos": [],
       "ok": true,
       "fuente": "Yahoo Finance",
       "simbolo": "DMX.V",
-      "hora": "2026-12-21T21:59:59+01:00",
+      "hora": "2026-12-22T18:49:35+01:00",
       "cambio_vs_anterior": 0.0
     },
     "ETH": {
@@ -56,61 +56,61 @@
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "ethereum",
-      "hora": "2026-12-22T12:04:24+01:00",
-      "cambio_24h": -0.0084,
-      "cambio_vs_anterior": -0.0206
+      "hora": "2026-12-22T19:08:07+01:00",
+      "cambio_24h": -0.0121,
+      "cambio_vs_anterior": -0.0105
     },
     "SOL": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "solana",
-      "hora": "2026-12-22T12:04:14+01:00",
-      "cambio_24h": 0.0004,
-      "cambio_vs_anterior": -0.0057
+      "hora": "2026-12-22T19:08:01+01:00",
+      "cambio_24h": -0.0036,
+      "cambio_vs_anterior": -0.0135
     },
     "XRP": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "ripple",
-      "hora": "2026-12-22T12:04:14+01:00",
-      "cambio_24h": -0.0105,
-      "cambio_vs_anterior": -0.0099
+      "hora": "2026-12-22T19:07:50+01:00",
+      "cambio_24h": -0.0169,
+      "cambio_vs_anterior": -0.0168
     },
     "LINK": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "chainlink",
-      "hora": "2026-12-22T12:04:14+01:00",
-      "cambio_24h": -0.0081,
-      "cambio_vs_anterior": -0.0097
+      "hora": "2026-12-22T19:08:01+01:00",
+      "cambio_24h": -0.0209,
+      "cambio_vs_anterior": -0.0223
     },
     "RENDER": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "render-token",
-      "hora": "2026-12-22T12:04:24+01:00",
-      "cambio_24h": -0.0246,
-      "cambio_vs_anterior": -0.0129
+      "hora": "2026-12-22T19:08:07+01:00",
+      "cambio_24h": -0.0329,
+      "cambio_vs_anterior": -0.0266
     },
     "EURCAD": {
       "fallos": [],
       "ok": true,
       "fuente": "Yahoo Finance",
       "simbolo": "EURCAD=X",
-      "hora": "2026-12-22T12:04:46+01:00",
-      "cambio_vs_anterior": 0.0003
+      "hora": "2026-12-22T19:08:31+01:00",
+      "cambio_vs_anterior": -0.0008
     },
     "EURUSD": {
       "fallos": [],
       "ok": true,
       "fuente": "Yahoo Finance",
       "simbolo": "EURUSD=X",
-      "hora": "2026-12-22T12:04:08+01:00",
-      "cambio_vs_anterior": 0.0015
+      "hora": "2026-12-22T19:08:07+01:00",
+      "cambio_vs_anterior": 0.0
     }
   },
   "errores": [],
@@ -251,8 +251,8 @@
   "escaner": {
     "analizados": 197,
     "total": 199,
-    "en_caida": 75,
-    "con_senal": 40,
+    "en_caida": 74,
+    "con_senal": 39,
     "fallos": 2
   }
 }
