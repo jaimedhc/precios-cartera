@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T00:25:18+01:00",
+  "actualizado": "2026-12-24T04:37:04+01:00",
   "activos": {
     "IE00BYX5NX33": {
       "fallos": [],
@@ -25,7 +25,7 @@
       "fuente": "Yahoo Finance",
       "simbolo": "MI9S.F",
       "hora": "2026-12-23T19:38:56+01:00",
-      "cambio_vs_anterior": -0.0002
+      "cambio_vs_anterior": 0.0
     },
     "IE000QAZP7L2": {
       "fallos": [],
@@ -49,90 +49,76 @@
       "fuente": "Yahoo Finance",
       "simbolo": "DMX.V",
       "hora": "2026-12-23T21:59:58+01:00",
-      "cambio_vs_anterior": -0.0392
+      "cambio_vs_anterior": 0.0
     },
     "ETH": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "ethereum",
-      "hora": "2026-12-24T00:23:42+01:00",
-      "cambio_24h": -0.0204,
-      "cambio_vs_anterior": 0.0062
+      "hora": "2026-12-24T04:35:46+01:00",
+      "cambio_24h": 0.0068,
+      "cambio_vs_anterior": 0.0021
     },
     "SOL": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "solana",
-      "hora": "2026-12-24T00:23:42+01:00",
-      "cambio_24h": -0.0306,
-      "cambio_vs_anterior": -0.0005
+      "hora": "2026-12-24T04:36:08+01:00",
+      "cambio_24h": 0.0081,
+      "cambio_vs_anterior": -0.004
     },
     "XRP": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "ripple",
-      "hora": "2026-12-24T00:23:42+01:00",
-      "cambio_24h": -0.0101,
-      "cambio_vs_anterior": 0.0078
+      "hora": "2026-12-24T04:36:08+01:00",
+      "cambio_24h": 0.0174,
+      "cambio_vs_anterior": 0.0017
     },
     "LINK": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "chainlink",
-      "hora": "2026-12-24T00:23:57+01:00",
-      "cambio_24h": -0.0281,
-      "cambio_vs_anterior": 0.0028
+      "hora": "2026-12-24T04:36:08+01:00",
+      "cambio_24h": 0.0139,
+      "cambio_vs_anterior": 0.0042
     },
     "RENDER": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "render-token",
-      "hora": "2026-12-24T00:23:42+01:00",
-      "cambio_24h": -0.0127,
-      "cambio_vs_anterior": 0.0003
+      "hora": "2026-12-24T04:36:08+01:00",
+      "cambio_24h": 0.032,
+      "cambio_vs_anterior": 0.0014
     },
     "EURCAD": {
       "fallos": [],
       "ok": true,
       "fuente": "Yahoo Finance",
       "simbolo": "EURCAD=X",
-      "hora": "2026-12-24T00:24:17+01:00",
-      "cambio_vs_anterior": 0.0005
+      "hora": "2026-12-24T04:36:31+01:00",
+      "cambio_vs_anterior": 0.0002
     },
     "EURUSD": {
       "fallos": [],
       "ok": true,
       "fuente": "Yahoo Finance",
       "simbolo": "EURUSD=X",
-      "hora": "2026-12-24T00:24:08+01:00",
-      "cambio_vs_anterior": 0.0
+      "hora": "2026-12-24T04:36:08+01:00",
+      "cambio_vs_anterior": 0.001
     }
   },
-  "errores": [
-    "Gráficos: RENDER: coingecko: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/coins/render-token/market_chart?vs_currency=eur&days=365"
-  ],
+  "errores": [],
   "graficos": {
     "fecha": "2026-12-24",
-    "actualizado": "2026-12-24T00:24:20+01:00",
+    "actualizado": "2026-12-24T04:36:34+01:00",
     "intentados": [
-      "IE00BYX5NX33",
-      "LU0625737910",
-      "LU0171305526",
-      "IE000QAZP7L2",
-      "IE00B43VDT70",
-      "CA2548481043",
-      "ETH",
-      "SOL",
-      "XRP",
-      "LINK",
-      "RENDER",
-      "EURCAD",
-      "EURUSD"
+      "RENDER"
     ],
     "activos": {
       "IE00BYX5NX33": {
@@ -226,9 +212,13 @@
         "guardados": 385
       },
       "RENDER": {
-        "ok": false,
-        "intento": "2026-12-24T00:24:20+01:00",
-        "fallo": "coingecko: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/coins/render-token/market_chart?vs_currency=eur&days=365"
+        "ok": true,
+        "fuente": "CoinGecko (render-token)",
+        "intento": "2026-12-24T04:36:34+01:00",
+        "descargados": 365,
+        "desde": "2025-12-24",
+        "hasta": "2026-12-23",
+        "guardados": 386
       },
       "EURCAD": {
         "ok": true,
@@ -256,5 +246,12 @@
   "vigilancia": {
     "ok": 6,
     "fallos": []
+  },
+  "escaner": {
+    "analizados": 197,
+    "total": 199,
+    "en_caida": 76,
+    "con_senal": 30,
+    "fallos": 2
   }
 }
