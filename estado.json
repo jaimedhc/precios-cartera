@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T12:13:54+01:00",
+  "actualizado": "2026-12-24T18:53:29+01:00",
   "activos": {
     "IE00BYX5NX33": {
       "fallos": [],
@@ -7,7 +7,7 @@
       "fuente": "FT Markets",
       "simbolo": "IE00BYX5NX33:EUR",
       "hora": null,
-      "cambio_vs_anterior": 0.0103
+      "cambio_vs_anterior": 0.0
     },
     "LU0625737910": {
       "fallos": [],
@@ -15,7 +15,7 @@
       "fuente": "FT Markets",
       "simbolo": "LU0625737910:EUR",
       "hora": null,
-      "cambio_vs_anterior": 0.0
+      "cambio_vs_anterior": 0.0165
     },
     "LU0171305526": {
       "fallos": [
@@ -33,7 +33,7 @@
       "fuente": "FT Markets",
       "simbolo": "IE000QAZP7L2:EUR",
       "hora": null,
-      "cambio_vs_anterior": 0.0
+      "cambio_vs_anterior": -0.0023
     },
     "IE00B43VDT70": {
       "fallos": [],
@@ -48,69 +48,69 @@
       "ok": true,
       "fuente": "Yahoo Finance",
       "simbolo": "DMX.V",
-      "hora": "2026-12-23T21:59:58+01:00",
-      "cambio_vs_anterior": 0.0
+      "hora": "2026-12-24T18:42:37+01:00",
+      "cambio_vs_anterior": 0.0408
     },
     "ETH": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "ethereum",
-      "hora": "2026-12-24T12:12:50+01:00",
-      "cambio_24h": 0.0294,
-      "cambio_vs_anterior": 0.0236
+      "hora": "2026-12-24T18:52:38+01:00",
+      "cambio_24h": 0.0382,
+      "cambio_vs_anterior": 0.0069
     },
     "SOL": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "solana",
-      "hora": "2026-12-24T12:12:50+01:00",
-      "cambio_24h": 0.0249,
-      "cambio_vs_anterior": 0.0272
+      "hora": "2026-12-24T18:52:38+01:00",
+      "cambio_24h": 0.033,
+      "cambio_vs_anterior": 0.0101
     },
     "XRP": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "ripple",
-      "hora": "2026-12-24T12:13:02+01:00",
-      "cambio_24h": 0.0241,
-      "cambio_vs_anterior": 0.0134
+      "hora": "2026-12-24T18:52:38+01:00",
+      "cambio_24h": 0.0607,
+      "cambio_vs_anterior": 0.0367
     },
     "LINK": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "chainlink",
-      "hora": "2026-12-24T12:13:02+01:00",
-      "cambio_24h": 0.0247,
-      "cambio_vs_anterior": 0.018
+      "hora": "2026-12-24T18:52:28+01:00",
+      "cambio_24h": 0.0361,
+      "cambio_vs_anterior": 0.0109
     },
     "RENDER": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "render-token",
-      "hora": "2026-12-24T12:12:50+01:00",
-      "cambio_24h": 0.0479,
-      "cambio_vs_anterior": 0.0247
+      "hora": "2026-12-24T18:52:28+01:00",
+      "cambio_24h": 0.0382,
+      "cambio_vs_anterior": 0.0087
     },
     "EURCAD": {
       "fallos": [],
       "ok": true,
       "fuente": "Yahoo Finance",
       "simbolo": "EURCAD=X",
-      "hora": "2026-12-24T12:13:25+01:00",
-      "cambio_vs_anterior": 0.0001
+      "hora": "2026-12-24T18:53:00+01:00",
+      "cambio_vs_anterior": 0.0012
     },
     "EURUSD": {
       "fallos": [],
       "ok": true,
       "fuente": "Yahoo Finance",
       "simbolo": "EURUSD=X",
-      "hora": "2026-12-24T12:13:12+01:00",
-      "cambio_vs_anterior": -0.0003
+      "hora": "2026-12-24T18:52:10+01:00",
+      "cambio_vs_anterior": 0.0024
     }
   },
   "errores": [],
@@ -250,8 +250,8 @@
   "escaner": {
     "analizados": 197,
     "total": 199,
-    "en_caida": 75,
-    "con_senal": 35,
+    "en_caida": 74,
+    "con_senal": 34,
     "fallos": 2
   }
 }
