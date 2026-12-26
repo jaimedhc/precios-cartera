@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T23:05:07+01:00",
+  "actualizado": "2026-12-26T03:32:51+01:00",
   "activos": {
     "IE00BYX5NX33": {
       "fallos": [],
@@ -56,52 +56,52 @@
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "ethereum",
-      "hora": "2026-12-25T23:04:32+01:00",
-      "cambio_24h": 0.0273,
-      "cambio_vs_anterior": 0.0081
+      "hora": "2026-12-26T03:31:03+01:00",
+      "cambio_24h": 0.0113,
+      "cambio_vs_anterior": -0.0021
     },
     "SOL": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "solana",
-      "hora": "2026-12-25T23:04:24+01:00",
-      "cambio_24h": 0.0146,
-      "cambio_vs_anterior": 0.0035
+      "hora": "2026-12-26T03:31:23+01:00",
+      "cambio_24h": -0.0066,
+      "cambio_vs_anterior": -0.0018
     },
     "XRP": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "ripple",
-      "hora": "2026-12-25T23:04:32+01:00",
-      "cambio_24h": 0.0257,
-      "cambio_vs_anterior": 0.0069
+      "hora": "2026-12-26T03:31:03+01:00",
+      "cambio_24h": -0.0001,
+      "cambio_vs_anterior": -0.0029
     },
     "LINK": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "chainlink",
-      "hora": "2026-12-25T23:04:32+01:00",
-      "cambio_24h": 0.0069,
-      "cambio_vs_anterior": 0.0082
+      "hora": "2026-12-26T03:31:03+01:00",
+      "cambio_24h": -0.001,
+      "cambio_vs_anterior": 0.0041
     },
     "RENDER": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "render-token",
-      "hora": "2026-12-25T23:04:32+01:00",
-      "cambio_24h": 0.0004,
-      "cambio_vs_anterior": 0.0002
+      "hora": "2026-12-26T03:31:23+01:00",
+      "cambio_24h": -0.0062,
+      "cambio_vs_anterior": -0.0025
     },
     "EURCAD": {
       "fallos": [],
       "ok": true,
       "fuente": "Yahoo Finance",
       "simbolo": "EURCAD=X",
-      "hora": "2026-12-25T23:04:10+01:00",
+      "hora": "2026-12-25T23:28:10+01:00",
       "cambio_vs_anterior": 0.0
     },
     "EURUSD": {
@@ -109,23 +109,34 @@
       "ok": true,
       "fuente": "Yahoo Finance",
       "simbolo": "EURUSD=X",
-      "hora": "2026-12-25T23:04:10+01:00",
-      "cambio_vs_anterior": -0.0011
+      "hora": "2026-12-25T23:29:10+01:00",
+      "cambio_vs_anterior": 0.0
     }
   },
   "errores": [],
   "graficos": {
-    "fecha": "2026-12-25",
-    "actualizado": "2026-12-25T10:57:54+01:00",
+    "fecha": "2026-12-26",
+    "actualizado": "2026-12-26T03:31:46+01:00",
     "intentados": [
+      "IE00BYX5NX33",
+      "LU0625737910",
+      "LU0171305526",
+      "IE000QAZP7L2",
+      "IE00B43VDT70",
+      "CA2548481043",
+      "ETH",
       "SOL",
-      "RENDER"
+      "XRP",
+      "LINK",
+      "RENDER",
+      "EURCAD",
+      "EURUSD"
     ],
     "activos": {
       "IE00BYX5NX33": {
         "ok": true,
         "fuente": "Yahoo Finance (0P0001CLDK.F)",
-        "intento": "2026-12-25T03:55:34+01:00",
+        "intento": "2026-12-26T03:31:46+01:00",
         "descargados": 253,
         "desde": "2025-12-23",
         "hasta": "2026-12-23",
@@ -134,7 +145,7 @@
       "LU0625737910": {
         "ok": true,
         "fuente": "Yahoo Finance (LU0625737910.LU)",
-        "intento": "2026-12-25T03:55:34+01:00",
+        "intento": "2026-12-26T03:31:46+01:00",
         "descargados": 254,
         "desde": "2025-12-29",
         "hasta": "2026-12-23",
@@ -143,7 +154,7 @@
       "LU0171305526": {
         "ok": true,
         "fuente": "Yahoo Finance (MI9S.F)",
-        "intento": "2026-12-25T03:55:34+01:00",
+        "intento": "2026-12-26T03:31:46+01:00",
         "descargados": 1,
         "desde": "2026-12-23",
         "hasta": "2026-12-23",
@@ -152,7 +163,7 @@
       "IE000QAZP7L2": {
         "ok": true,
         "fuente": "Yahoo Finance (0P0001XF3Z.F)",
-        "intento": "2026-12-25T03:55:34+01:00",
+        "intento": "2026-12-26T03:31:46+01:00",
         "descargados": 241,
         "desde": "2025-12-23",
         "hasta": "2026-12-23",
@@ -160,17 +171,17 @@
       },
       "IE00B43VDT70": {
         "ok": true,
-        "fuente": "Yahoo Finance (8PSB.DE)",
-        "intento": "2026-12-25T03:55:34+01:00",
-        "descargados": 252,
-        "desde": "2025-12-23",
+        "fuente": "Yahoo Finance (SSLV.MI)",
+        "intento": "2026-12-26T03:31:46+01:00",
+        "descargados": 228,
+        "desde": "2026-01-30",
         "hasta": "2026-12-23",
         "guardados": 266
       },
       "CA2548481043": {
         "ok": true,
         "fuente": "Yahoo Finance (DMX.V)",
-        "intento": "2026-12-25T03:55:34+01:00",
+        "intento": "2026-12-26T03:31:46+01:00",
         "descargados": 252,
         "desde": "2025-12-24",
         "hasta": "2026-12-24",
@@ -179,52 +190,52 @@
       "ETH": {
         "ok": true,
         "fuente": "CoinGecko (ethereum)",
-        "intento": "2026-12-25T03:55:34+01:00",
+        "intento": "2026-12-26T03:31:46+01:00",
         "descargados": 365,
-        "desde": "2025-12-25",
-        "hasta": "2026-12-24",
-        "guardados": 387
+        "desde": "2025-12-26",
+        "hasta": "2026-12-25",
+        "guardados": 388
       },
       "SOL": {
         "ok": true,
         "fuente": "CoinGecko (solana)",
-        "intento": "2026-12-25T10:57:54+01:00",
+        "intento": "2026-12-26T03:31:46+01:00",
         "descargados": 365,
-        "desde": "2025-12-25",
-        "hasta": "2026-12-24",
-        "guardados": 387
+        "desde": "2025-12-26",
+        "hasta": "2026-12-25",
+        "guardados": 388
       },
       "XRP": {
         "ok": true,
         "fuente": "CoinGecko (ripple)",
-        "intento": "2026-12-25T03:55:34+01:00",
+        "intento": "2026-12-26T03:31:46+01:00",
         "descargados": 365,
-        "desde": "2025-12-25",
-        "hasta": "2026-12-24",
-        "guardados": 387
+        "desde": "2025-12-26",
+        "hasta": "2026-12-25",
+        "guardados": 388
       },
       "LINK": {
         "ok": true,
         "fuente": "CoinGecko (chainlink)",
-        "intento": "2026-12-25T03:55:34+01:00",
+        "intento": "2026-12-26T03:31:46+01:00",
         "descargados": 365,
-        "desde": "2025-12-25",
-        "hasta": "2026-12-24",
-        "guardados": 387
+        "desde": "2025-12-26",
+        "hasta": "2026-12-25",
+        "guardados": 388
       },
       "RENDER": {
         "ok": true,
         "fuente": "CoinGecko (render-token)",
-        "intento": "2026-12-25T10:57:54+01:00",
+        "intento": "2026-12-26T03:31:46+01:00",
         "descargados": 365,
-        "desde": "2025-12-25",
-        "hasta": "2026-12-24",
-        "guardados": 387
+        "desde": "2025-12-26",
+        "hasta": "2026-12-25",
+        "guardados": 388
       },
       "EURCAD": {
         "ok": true,
         "fuente": "Yahoo Finance (EURCAD=X)",
-        "intento": "2026-12-25T03:55:34+01:00",
+        "intento": "2026-12-26T03:31:46+01:00",
         "descargados": 259,
         "desde": "2025-12-26",
         "hasta": "2026-12-24",
@@ -233,7 +244,7 @@
       "EURUSD": {
         "ok": true,
         "fuente": "Yahoo Finance (EURUSD=X)",
-        "intento": "2026-12-25T03:55:34+01:00",
+        "intento": "2026-12-26T03:31:46+01:00",
         "descargados": 259,
         "desde": "2025-12-26",
         "hasta": "2026-12-24",
@@ -247,5 +258,12 @@
   "vigilancia": {
     "ok": 6,
     "fallos": []
+  },
+  "escaner": {
+    "analizados": 197,
+    "total": 199,
+    "en_caida": 72,
+    "con_senal": 45,
+    "fallos": 2
   }
 }
