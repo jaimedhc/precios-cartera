@@ -39,7 +39,7 @@
     "id": "IE00B43VDT70",
     "nombre": "Plata física (ETC)",
     "tipo": "ETC",
-    "precio": 36.77,
+    "precio": 36.495,
     "divisa": "EUR",
     "fecha": "2026-12-23",
     "fuente": "Yahoo Finance"
@@ -57,7 +57,7 @@
     "id": "ETH",
     "nombre": "Ethereum",
     "tipo": "Cripto",
-    "precio": 1482.67,
+    "precio": 1493.21,
     "divisa": "EUR",
     "fecha": "2026-12-27",
     "fuente": "CoinGecko"
@@ -66,7 +66,7 @@
     "id": "SOL",
     "nombre": "Solana",
     "tipo": "Cripto",
-    "precio": 56.13,
+    "precio": 56.63,
     "divisa": "EUR",
     "fecha": "2026-12-27",
     "fuente": "CoinGecko"
@@ -75,7 +75,7 @@
     "id": "XRP",
     "nombre": "XRP",
     "tipo": "Cripto",
-    "precio": 0.7499,
+    "precio": 0.7494,
     "divisa": "EUR",
     "fecha": "2026-12-27",
     "fuente": "CoinGecko"
@@ -84,7 +84,7 @@
     "id": "LINK",
     "nombre": "Chainlink",
     "tipo": "Cripto",
-    "precio": 7.33,
+    "precio": 7.34,
     "divisa": "EUR",
     "fecha": "2026-12-27",
     "fuente": "CoinGecko"
@@ -93,7 +93,7 @@
     "id": "RENDER",
     "nombre": "Render",
     "tipo": "Cripto",
-    "precio": 0.9505,
+    "precio": 0.9555,
     "divisa": "EUR",
     "fecha": "2026-12-27",
     "fuente": "CoinGecko"
