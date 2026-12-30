@@ -57,63 +57,63 @@
     "id": "ETH",
     "nombre": "Ethereum",
     "tipo": "Cripto",
-    "precio": 1434.65,
+    "precio": 1444.32,
     "divisa": "EUR",
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "fuente": "CoinGecko"
   },
   {
     "id": "SOL",
     "nombre": "Solana",
     "tipo": "Cripto",
-    "precio": 55.28,
+    "precio": 55.73,
     "divisa": "EUR",
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "fuente": "CoinGecko"
   },
   {
     "id": "XRP",
     "nombre": "XRP",
     "tipo": "Cripto",
-    "precio": 0.7012,
+    "precio": 0.7041,
     "divisa": "EUR",
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "fuente": "CoinGecko"
   },
   {
     "id": "LINK",
     "nombre": "Chainlink",
     "tipo": "Cripto",
-    "precio": 6.92,
+    "precio": 6.94,
     "divisa": "EUR",
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "fuente": "CoinGecko"
   },
   {
     "id": "RENDER",
     "nombre": "Render",
     "tipo": "Cripto",
-    "precio": 0.9176,
+    "precio": 0.9202,
     "divisa": "EUR",
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "fuente": "CoinGecko"
   },
   {
     "id": "EURCAD",
     "nombre": "Dólares canadienses por euro",
     "tipo": "Divisa",
-    "precio": 1.5304,
+    "precio": 1.5316,
     "divisa": "CAD",
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "fuente": "Yahoo Finance"
   },
   {
     "id": "EURUSD",
     "nombre": "Dólares estadounidenses por euro",
     "tipo": "Divisa",
-    "precio": 1.0626,
+    "precio": 1.0632,
     "divisa": "USD",
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "fuente": "Yahoo Finance"
   }
 ]
