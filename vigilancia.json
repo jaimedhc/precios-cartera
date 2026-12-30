@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T18:44:31+01:00",
+  "actualizado": "2026-12-30T23:20:21+01:00",
   "regla": "Compra en caída: entrada solo si el último cierre está al menos un 20 % por debajo del cierre más alto del último año y es más alto que los cierres de las 3 sesiones anteriores (ha dejado de caer). Stop orientativo: el mínimo de las últimas 10 sesiones, pero nunca más de un 8 % por debajo del cierre. La media de 200 sesiones es solo una referencia de hasta dónde suele llegar un rebote. El crecimiento del negocio, la valoración y la fecha de resultados se comprueban aparte.",
   "nota": "Calculado con cierres diarios sin ajustar por dividendos (como los gráficos del bróker), solo con sesiones ya cerradas. 'en_curso' es el precio de la sesión abierta, si la hay. 'stop_orientativo' supone entrar al último cierre.",
   "valores": [
@@ -9,29 +9,25 @@
       "simbolo": "NVDA",
       "mercado": "Nasdaq",
       "divisa": "USD",
-      "fecha": "2026-12-29",
-      "cierre": 140.11,
-      "cambio_1d": -0.0123,
-      "cambio_5d": -0.0094,
-      "cambio_20d": -0.0815,
+      "fecha": "2026-12-30",
+      "cierre": 136.67,
+      "cambio_1d": -0.0246,
+      "cambio_5d": 0.0129,
+      "cambio_20d": -0.1277,
       "max_52s": 239.24,
       "fecha_max_52s": "2026-10-06",
-      "caida_desde_max_52s": 0.4144,
+      "caida_desde_max_52s": 0.4287,
       "en_caida": true,
       "max_3_previo": 141.85,
       "giro": false,
       "senal_entrada": false,
-      "rebote_desde_minimo_20": 0.1752,
+      "rebote_desde_minimo_20": 0.1464,
       "min_10": 118.25,
-      "stop_orientativo": 128.9,
+      "stop_orientativo": 125.74,
       "distancia_stop": -0.08,
-      "media_200": 197.66,
-      "distancia_media_200": -0.2912,
-      "fuente": "Yahoo Finance (NVDA)",
-      "en_curso": {
-        "fecha": "2026-12-30",
-        "precio": 136.91
-      }
+      "media_200": 197.43,
+      "distancia_media_200": -0.3077,
+      "fuente": "Yahoo Finance (NVDA)"
     },
     {
       "id": "ES0177542018",

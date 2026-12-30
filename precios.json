@@ -30,9 +30,9 @@
     "id": "IE000QAZP7L2",
     "nombre": "iShares Emerging Markets (S Acc EUR)",
     "tipo": "Fondo",
-    "precio": 12.87,
+    "precio": 13.05,
     "divisa": "EUR",
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-29",
     "fuente": "FT Markets"
   },
   {
@@ -57,7 +57,7 @@
     "id": "ETH",
     "nombre": "Ethereum",
     "tipo": "Cripto",
-    "precio": 1477.26,
+    "precio": 1500.45,
     "divisa": "EUR",
     "fecha": "2026-12-30",
     "fuente": "CoinGecko"
@@ -66,7 +66,7 @@
     "id": "SOL",
     "nombre": "Solana",
     "tipo": "Cripto",
-    "precio": 55.86,
+    "precio": 56.71,
     "divisa": "EUR",
     "fecha": "2026-12-30",
     "fuente": "CoinGecko"
@@ -75,7 +75,7 @@
     "id": "XRP",
     "nombre": "XRP",
     "tipo": "Cripto",
-    "precio": 0.7027,
+    "precio": 0.7135,
     "divisa": "EUR",
     "fecha": "2026-12-30",
     "fuente": "CoinGecko"
@@ -84,7 +84,7 @@
     "id": "LINK",
     "nombre": "Chainlink",
     "tipo": "Cripto",
-    "precio": 7.01,
+    "precio": 7.15,
     "divisa": "EUR",
     "fecha": "2026-12-30",
     "fuente": "CoinGecko"
@@ -93,7 +93,7 @@
     "id": "RENDER",
     "nombre": "Render",
     "tipo": "Cripto",
-    "precio": 0.9306,
+    "precio": 0.9416,
     "divisa": "EUR",
     "fecha": "2026-12-30",
     "fuente": "CoinGecko"
@@ -102,7 +102,7 @@
     "id": "EURCAD",
     "nombre": "Dólares canadienses por euro",
     "tipo": "Divisa",
-    "precio": 1.5292,
+    "precio": 1.5279,
     "divisa": "CAD",
     "fecha": "2026-12-30",
     "fuente": "Yahoo Finance"
