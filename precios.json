@@ -3,27 +3,27 @@
     "id": "IE00BYX5NX33",
     "nombre": "Fidelity MSCI World",
     "tipo": "Fondo",
-    "precio": 14.76,
+    "precio": 14.77,
     "divisa": "EUR",
-    "fecha": "2026-12-24",
+    "fecha": "2026-12-29",
     "fuente": "FT Markets"
   },
   {
     "id": "LU0625737910",
     "nombre": "Pictet China Index",
     "tipo": "Fondo",
-    "precio": 125.59,
+    "precio": 123.82,
     "divisa": "EUR",
-    "fecha": "2026-12-24",
+    "fecha": "2026-12-28",
     "fuente": "FT Markets"
   },
   {
     "id": "LU0171305526",
     "nombre": "BlackRock World Gold",
     "tipo": "Fondo",
-    "precio": 84.554,
+    "precio": 84.475,
     "divisa": "EUR",
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "fuente": "Yahoo Finance"
   },
   {
@@ -57,7 +57,7 @@
     "id": "ETH",
     "nombre": "Ethereum",
     "tipo": "Cripto",
-    "precio": 1444.32,
+    "precio": 1481.69,
     "divisa": "EUR",
     "fecha": "2026-12-30",
     "fuente": "CoinGecko"
@@ -66,7 +66,7 @@
     "id": "SOL",
     "nombre": "Solana",
     "tipo": "Cripto",
-    "precio": 55.73,
+    "precio": 56.64,
     "divisa": "EUR",
     "fecha": "2026-12-30",
     "fuente": "CoinGecko"
@@ -75,7 +75,7 @@
     "id": "XRP",
     "nombre": "XRP",
     "tipo": "Cripto",
-    "precio": 0.7041,
+    "precio": 0.7114,
     "divisa": "EUR",
     "fecha": "2026-12-30",
     "fuente": "CoinGecko"
@@ -84,7 +84,7 @@
     "id": "LINK",
     "nombre": "Chainlink",
     "tipo": "Cripto",
-    "precio": 6.94,
+    "precio": 7.06,
     "divisa": "EUR",
     "fecha": "2026-12-30",
     "fuente": "CoinGecko"
@@ -93,7 +93,7 @@
     "id": "RENDER",
     "nombre": "Render",
     "tipo": "Cripto",
-    "precio": 0.9202,
+    "precio": 0.9413,
     "divisa": "EUR",
     "fecha": "2026-12-30",
     "fuente": "CoinGecko"
@@ -102,7 +102,7 @@
     "id": "EURCAD",
     "nombre": "Dólares canadienses por euro",
     "tipo": "Divisa",
-    "precio": 1.5316,
+    "precio": 1.5312,
     "divisa": "CAD",
     "fecha": "2026-12-30",
     "fuente": "Yahoo Finance"
@@ -111,7 +111,7 @@
     "id": "EURUSD",
     "nombre": "Dólares estadounidenses por euro",
     "tipo": "Divisa",
-    "precio": 1.0632,
+    "precio": 1.0617,
     "divisa": "USD",
     "fecha": "2026-12-30",
     "fuente": "Yahoo Finance"
