@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T15:39:48+01:00",
+  "actualizado": "2027-01-01T22:37:32+01:00",
   "activos": {
     "IE00BYX5NX33": {
       "fallos": [],
@@ -56,52 +56,52 @@
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "ethereum",
-      "hora": "2027-01-01T15:38:42+01:00",
-      "cambio_24h": -0.0223,
-      "cambio_vs_anterior": 0.0065
+      "hora": "2027-01-01T22:36:30+01:00",
+      "cambio_24h": -0.0142,
+      "cambio_vs_anterior": -0.0195
     },
     "SOL": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "solana",
-      "hora": "2027-01-01T15:38:51+01:00",
-      "cambio_24h": -0.0328,
-      "cambio_vs_anterior": 0.0058
+      "hora": "2027-01-01T22:36:43+01:00",
+      "cambio_24h": -0.0098,
+      "cambio_vs_anterior": -0.0147
     },
     "XRP": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "ripple",
-      "hora": "2027-01-01T15:38:51+01:00",
-      "cambio_24h": -0.0148,
-      "cambio_vs_anterior": 0.0026
+      "hora": "2027-01-01T22:36:30+01:00",
+      "cambio_24h": -0.0056,
+      "cambio_vs_anterior": -0.0051
     },
     "LINK": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "chainlink",
-      "hora": "2027-01-01T15:38:32+01:00",
-      "cambio_24h": -0.0321,
-      "cambio_vs_anterior": 0.01
+      "hora": "2027-01-01T22:36:30+01:00",
+      "cambio_24h": -0.014,
+      "cambio_vs_anterior": -0.0169
     },
     "RENDER": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "render-token",
-      "hora": "2027-01-01T15:38:42+01:00",
-      "cambio_24h": -0.0323,
-      "cambio_vs_anterior": 0.0099
+      "hora": "2027-01-01T22:36:43+01:00",
+      "cambio_24h": -0.0169,
+      "cambio_vs_anterior": -0.0176
     },
     "EURCAD": {
       "fallos": [],
       "ok": true,
       "fuente": "Yahoo Finance",
       "simbolo": "EURCAD=X",
-      "hora": "2027-01-01T15:00:04+01:00",
+      "hora": "2027-01-01T22:00:41+01:00",
       "cambio_vs_anterior": 0.0
     },
     "EURUSD": {
