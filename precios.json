@@ -57,7 +57,7 @@
     "id": "ETH",
     "nombre": "Ethereum",
     "tipo": "Cripto",
-    "precio": 1510.44,
+    "precio": 1520.26,
     "divisa": "EUR",
     "fecha": "2027-01-01",
     "fuente": "CoinGecko"
@@ -66,7 +66,7 @@
     "id": "SOL",
     "nombre": "Solana",
     "tipo": "Cripto",
-    "precio": 56.8,
+    "precio": 57.13,
     "divisa": "EUR",
     "fecha": "2027-01-01",
     "fuente": "CoinGecko"
@@ -75,7 +75,7 @@
     "id": "XRP",
     "nombre": "XRP",
     "tipo": "Cripto",
-    "precio": 0.702,
+    "precio": 0.7038,
     "divisa": "EUR",
     "fecha": "2027-01-01",
     "fuente": "CoinGecko"
@@ -84,7 +84,7 @@
     "id": "LINK",
     "nombre": "Chainlink",
     "tipo": "Cripto",
-    "precio": 7.01,
+    "precio": 7.08,
     "divisa": "EUR",
     "fecha": "2027-01-01",
     "fuente": "CoinGecko"
@@ -93,7 +93,7 @@
     "id": "RENDER",
     "nombre": "Render",
     "tipo": "Cripto",
-    "precio": 0.9314,
+    "precio": 0.9406,
     "divisa": "EUR",
     "fecha": "2027-01-01",
     "fuente": "CoinGecko"
