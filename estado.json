@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T03:28:53+01:00",
+  "actualizado": "2027-01-02T10:32:15+01:00",
   "activos": {
     "IE00BYX5NX33": {
       "fallos": [],
@@ -56,53 +56,53 @@
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "ethereum",
-      "hora": "2027-01-02T03:27:42+01:00",
-      "cambio_24h": -0.0292,
-      "cambio_vs_anterior": -0.0181
+      "hora": "2027-01-02T10:31:19+01:00",
+      "cambio_24h": -0.051,
+      "cambio_vs_anterior": -0.0117
     },
     "SOL": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "solana",
-      "hora": "2027-01-02T03:27:32+01:00",
-      "cambio_24h": -0.0293,
-      "cambio_vs_anterior": -0.0231
+      "hora": "2027-01-02T10:31:19+01:00",
+      "cambio_24h": -0.0458,
+      "cambio_vs_anterior": -0.0071
     },
     "XRP": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "ripple",
-      "hora": "2027-01-02T03:27:42+01:00",
-      "cambio_24h": -0.0237,
-      "cambio_vs_anterior": -0.0217
+      "hora": "2027-01-02T10:31:19+01:00",
+      "cambio_24h": -0.0348,
+      "cambio_vs_anterior": -0.0042
     },
     "LINK": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "chainlink",
-      "hora": "2027-01-02T03:27:32+01:00",
-      "cambio_24h": -0.0297,
-      "cambio_vs_anterior": -0.023
+      "hora": "2027-01-02T10:31:04+01:00",
+      "cambio_24h": -0.0535,
+      "cambio_vs_anterior": -0.0118
     },
     "RENDER": {
       "fallos": [],
       "ok": true,
       "fuente": "CoinGecko",
       "simbolo": "render-token",
-      "hora": "2027-01-02T03:27:42+01:00",
-      "cambio_24h": -0.0305,
-      "cambio_vs_anterior": -0.0237
+      "hora": "2027-01-02T10:31:19+01:00",
+      "cambio_24h": -0.036,
+      "cambio_vs_anterior": 0.0035
     },
     "EURCAD": {
       "fallos": [],
       "ok": true,
       "fuente": "Yahoo Finance",
       "simbolo": "EURCAD=X",
-      "hora": "2027-01-01T23:29:43+01:00",
-      "cambio_vs_anterior": -0.0001
+      "hora": "2027-01-02T06:20:23+01:00",
+      "cambio_vs_anterior": 0.0001
     },
     "EURUSD": {
       "fallos": [],
@@ -110,7 +110,7 @@
       "fuente": "Yahoo Finance",
       "simbolo": "EURUSD=X",
       "hora": "2027-01-01T23:29:43+01:00",
-      "cambio_vs_anterior": -0.0008
+      "cambio_vs_anterior": 0.0
     }
   },
   "errores": [],
@@ -258,5 +258,12 @@
   "vigilancia": {
     "ok": 6,
     "fallos": []
+  },
+  "escaner": {
+    "analizados": 197,
+    "total": 199,
+    "en_caida": 75,
+    "con_senal": 8,
+    "fallos": 2
   }
 }
